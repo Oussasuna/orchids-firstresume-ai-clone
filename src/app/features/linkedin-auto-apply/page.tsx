@@ -5,7 +5,7 @@ export default function LinkedinAutoApplyPage() {
     <FeaturePageLayout
       heroTitle="Automate your job applications on LinkedIn with our new chrome extension."
       heroSubtitle="Install our chrome extension from the web store, select the jobs you want to apply for, and let us do the rest."
-      screenshotPlaceholder="LoopCV logo connecting to LinkedIn logo with arrows illustration"
+      screenshotPlaceholder="FirstResume logo connecting to LinkedIn logo with arrows illustration"
       infoBar="Not sure how to connect our LinkedIn plugin? Contact our team to learn more."
       sections={[
         {
