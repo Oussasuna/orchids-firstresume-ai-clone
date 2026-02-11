@@ -246,7 +246,7 @@ export default function FeaturePageLayout({
             <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="text-white"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 12h14M12 5l7 7-7 7" /></svg>
           </div>
           <h2 className="text-[28px] md:text-[36px] font-extrabold text-[#1a1a1a] mb-6">
-            {finalCtaTitle || "Loopcv Helps You Find A Job Faster"}
+            {finalCtaTitle || "FirstResume Helps You Find A Job Faster"}
           </h2>
           <Link
             href="#"
