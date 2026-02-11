@@ -11,7 +11,7 @@ import { CheckCircle2 } from 'lucide-react';
 
 const GetStartedSteps: React.FC = () => {
   return (
-    <section className="section-padding bg-background w-full overflow-hidden">
+    <section className="py-[80px] md:py-[120px] bg-white w-full overflow-hidden">
       <div className="container mx-auto px-6 max-w-[1200px]">
         {/* Header Area */}
         <div className="text-center mb-16">
