@@ -67,7 +67,7 @@ export default function AiMockInterviewPage() {
           Enhance your interview preparation with the AI Mock Interview, available directly in your FirstResume dashboard. For every job match, you can instantly launch a simulated interview tailored to the role you are applying for. Answer role-specific and behavioral questions, practice as many times as you need, and receive instant feedback to refine your skills.
         </p>
         <Link
-          href="#"
+          href="https://app.firstresume.ai"
           className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
         >
           Start today
@@ -108,7 +108,7 @@ export default function AiMockInterviewPage() {
 
         <div className="mt-10">
           <Link
-            href="#"
+            href="https://app.firstresume.ai"
             className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
           >
             Start today
@@ -123,7 +123,7 @@ export default function AiMockInterviewPage() {
         </h2>
         <p className="text-[#777] text-[14px] text-center mb-10">
           We&apos;ve got answers. Find more on our{" "}
-          <a href="#" className="underline text-[#555]">support page</a>.
+          <a href="https://app.firstresume.ai" className="underline text-[#555]">support page</a>.
         </p>
 
         <div className="space-y-3">
@@ -156,7 +156,7 @@ export default function AiMockInterviewPage() {
           FirstResume Helps <span className="underline decoration-[#FFD700] decoration-4 underline-offset-4">You</span> Find A Job Faster
         </h2>
         <Link
-          href="#"
+          href="https://app.firstresume.ai"
           className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
         >
           Join the FirstResume community &nbsp;&rarr;
