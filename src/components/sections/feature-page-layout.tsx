@@ -209,7 +209,7 @@ export default function FeaturePageLayout({
         <section className="bg-[#1a1a1a] py-16 mt-8">
           <div className="max-w-[700px] mx-auto text-center px-6">
             <h2 className="text-[28px] md:text-[36px] font-extrabold text-white mb-4">
-              {convincedTitle || "Still Not Convinced? Start With Free Account!"}
+              {convincedTitle || "Still Not Convinced? Start With A Free Account!"}
             </h2>
             <p className="text-[#aaa] text-[15px] mb-8 leading-relaxed">
               {convincedSubtitle || "Loopcv users get in average 50% more interviews and they spend 10 hours less per week. Start automating your job search today."}
