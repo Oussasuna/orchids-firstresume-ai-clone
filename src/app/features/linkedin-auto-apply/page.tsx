@@ -21,7 +21,7 @@ export default function LinkedinAutoApplyPage() {
           description: "Discover the power of our LinkedIn extension in optimizing your job application processes. From automated form filling to interactive question answering, our chrome extension does it all.",
         },
       ]}
-      stepsHeading="Getting Started With The Loopcv Extension"
+      stepsHeading="Getting Started With The FirstResume Extension"
       steps={[
         {
           title: "Filter And Find Extension-Supported Matches",
