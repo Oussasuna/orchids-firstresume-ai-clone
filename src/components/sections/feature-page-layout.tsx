@@ -252,7 +252,7 @@ export default function FeaturePageLayout({
             href="#"
             className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
           >
-            {finalCtaButton || "Join the Loopcv community"} &nbsp;&rarr;
+            {finalCtaButton || "Join the FirstResume community"} &nbsp;&rarr;
           </Link>
         </section>
       )}
