@@ -15,7 +15,7 @@ const GetStartedSteps: React.FC = () => {
       <div className="container mx-auto px-6 max-w-[1200px]">
         {/* Header Area */}
         <div className="text-center mb-16">
-          <p className="label-blue mb-4 text-[#00a3ff] font-bold text-sm tracking-wide uppercase">
+            <p className="mb-4 text-[#00a3ff] font-bold text-[14px] tracking-wide">
             How to get started?
           </p>
           <h2 className="text-[#000000] text-[36px] md:text-[42px] font-bold leading-[1.2] tracking-[-0.02em]">
