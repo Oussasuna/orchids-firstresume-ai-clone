@@ -212,7 +212,7 @@ export default function FeaturePageLayout({
               {convincedTitle || "Still Not Convinced? Start With A Free Account!"}
             </h2>
             <p className="text-[#aaa] text-[15px] mb-8 leading-relaxed">
-              {convincedSubtitle || "Loopcv users get in average 50% more interviews and they spend 10 hours less per week. Start automating your job search today."}
+              {convincedSubtitle || "FirstResume users get on average 50% more interviews and spend 10 hours less per week. Start automating your job search today."}
             </p>
             <Link
               href="#"
