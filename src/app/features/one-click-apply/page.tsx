@@ -5,7 +5,7 @@ export default function OneClickApplyPage() {
   return (
     <FeaturePageLayout
       heroTitle="Apply with one click to every job"
-      heroSubtitle="Loopcv collects jobs that match your profile and finds the best way to apply. If you don't want to apply automatically you can still evaluate every opportunity and apply with a single click."
+      heroSubtitle="FirstResume collects jobs that match your profile and finds the best way to apply. If you don't want to apply automatically you can still evaluate every opportunity and apply with a single click."
       screenshotPlaceholder="Job detail card — Project Controls Manager at SCS Engineers, Date Matched, Company, Location (Remote, Belgium), Score 68.72%, Timeline with email status"
       infoBar="Find more details for each job in a single dashboard. Send an email to a company with a single click."
       sections={[
