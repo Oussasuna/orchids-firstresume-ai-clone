@@ -40,7 +40,7 @@ export default function DynamicEmailsPage() {
                 <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#555" strokeWidth={2}><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               </div>
               <h4 className="font-bold text-[15px] text-[#1a1a1a] mb-2">Send daily emails</h4>
-              <p className="text-[#666] text-[13px]">Loopcv collects jobs and finds the email of the company automatically.</p>
+              <p className="text-[#666] text-[13px]">FirstResume collects jobs and finds the email of the company automatically.</p>
             </div>
             <div className="space-y-4">
               <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e5e5e5]">
@@ -49,7 +49,7 @@ export default function DynamicEmailsPage() {
               </div>
               <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e5e5e5]">
                 <h4 className="font-bold text-[15px] text-[#1a1a1a] mb-2">Write unique emails</h4>
-                <p className="text-[#666] text-[13px]">Using Loopcv you can fully optimize your writing, testing various email templates and A/B testing them.</p>
+                <p className="text-[#666] text-[13px]">Using FirstResume you can fully optimize your writing, testing various email templates and A/B testing them.</p>
               </div>
             </div>
           </div>
