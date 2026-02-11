@@ -150,7 +150,7 @@ export default function FeaturePageLayout({
                   </h2>
                   <p className="text-[#555] text-[15px] leading-relaxed">{sec.description}</p>
                   <Link
-                    href="#"
+                    href="https://app.firstresume.ai"
                     className="inline-flex items-center bg-[#1a1a1a] text-white px-6 py-3 rounded-full font-semibold text-[14px] hover:bg-[#333] transition-colors"
                   >
                     Start today
@@ -185,7 +185,7 @@ export default function FeaturePageLayout({
                     <h3 className="text-[24px] font-extrabold text-[#1a1a1a]">{step.title}</h3>
                     <p className="text-[#555] text-[15px] leading-relaxed">{step.description}</p>
                     <Link
-                      href="#"
+                      href="https://app.firstresume.ai"
                       className="inline-flex items-center bg-[#1a1a1a] text-white px-6 py-3 rounded-full font-semibold text-[14px] hover:bg-[#333] transition-colors"
                     >
                       Start today
@@ -215,7 +215,7 @@ export default function FeaturePageLayout({
               {convincedSubtitle || "FirstResume users get on average 50% more interviews and spend 10 hours less per week. Start automating your job search today."}
             </p>
             <Link
-              href="#"
+              href="https://app.firstresume.ai"
               className="inline-flex items-center border-2 border-white text-white px-8 py-3 rounded-full font-semibold text-[15px] hover:bg-white hover:text-[#1a1a1a] transition-colors"
             >
               Start Free Trial
@@ -232,7 +232,7 @@ export default function FeaturePageLayout({
             {communityCta.title}
           </h2>
           <Link
-            href="#"
+            href="https://app.firstresume.ai"
             className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
           >
             {communityCta.button}
@@ -249,7 +249,7 @@ export default function FeaturePageLayout({
             {finalCtaTitle || "FirstResume Helps You Find A Job Faster"}
           </h2>
           <Link
-            href="#"
+            href="https://app.firstresume.ai"
             className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
           >
             {finalCtaButton || "Join the FirstResume community"} &nbsp;&rarr;
