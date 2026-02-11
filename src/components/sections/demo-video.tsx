@@ -32,17 +32,6 @@ const DemoVideo = () => {
         </div>
       </div>
 
-      <style jsx global>{`
-        /* Overriding any default iframe styles if necessary to ensure pixel perfection */
-        .w-embed-youtubevideo {
-          width: 100%;
-          position: relative;
-        }
-        .w-embed-youtubevideo iframe {
-          width: 100%;
-          border: none;
-        }
-      `}</style>
     </section>
   );
 };
