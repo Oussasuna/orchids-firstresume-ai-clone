@@ -51,12 +51,6 @@ const PreFooterCTA = () => {
         </div>
       </div>
 
-      <style jsx global>{`
-        /* Ensuring consistent font-family across the section */
-        .text-black {
-          font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
-        }
-      `}</style>
     </section>
   );
 };
