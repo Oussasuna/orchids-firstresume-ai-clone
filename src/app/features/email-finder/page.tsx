@@ -23,14 +23,14 @@ export default function EmailFinderPage() {
                 <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#555" strokeWidth={2}><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               </div>
               <h4 className="font-bold text-[15px] text-[#1a1a1a] mb-2">Send daily emails</h4>
-              <p className="text-[#666] text-[13px]">Loopcv collects jobs and finds the email of the company automatically.</p>
+              <p className="text-[#666] text-[13px]">FirstResume collects jobs and finds the email of the company automatically.</p>
             </div>
             <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e5e5e5]">
               <div className="w-10 h-10 rounded-full bg-[#E8EDF2] flex items-center justify-center mb-3">
                 <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#555" strokeWidth={2}><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
               </div>
               <h4 className="font-bold text-[15px] text-[#1a1a1a] mb-2">Write unique emails</h4>
-              <p className="text-[#666] text-[13px]">Using Loopcv you can fully optimize your writing, testing various email templates and A/B testing them.</p>
+              <p className="text-[#666] text-[13px]">Using FirstResume you can fully optimize your writing, testing various email templates and A/B testing them.</p>
             </div>
           </div>
         </section>
