@@ -128,15 +128,17 @@ const Navbar = () => {
                           ))}
                         </div>
                       ) : (
-                        item.dropdown.map((sub, sIdx) => (
-                          <a
-                            key={sIdx}
-                            href={sub.href}
-                            className="block px-4 py-3 text-[14px] text-gray-700 hover:bg-gray-50 hover:text-black rounded-xl transition-colors whitespace-nowrap"
-                          >
-                            {sub.name}
-                          </a>
-                        ))
+                        <div className={item.dropdown.length > 6 ? 'grid grid-cols-2 gap-0' : ''}>
+                          {item.dropdown.map((sub, sIdx) => (
+                            <a
+                              key={sIdx}
+                              href={sub.href}
+                              className="block px-4 py-3 text-[14px] text-gray-700 hover:bg-gray-50 hover:text-black rounded-xl transition-colors whitespace-nowrap"
+                            >
+                              {sub.name}
+                            </a>
+                          ))}
+                        </div>
                       )}
                     </div>
                   </div>
