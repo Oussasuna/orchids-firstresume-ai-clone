@@ -113,9 +113,9 @@ const Navbar = () => {
                   <ChevronDown className="w-4 h-4 text-[#050505] transition-transform duration-200 group-hover:rotate-180" />
                   
                   {/* Dropdown Menu */}
-                  <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                    <div className={`bg-white rounded-2xl shadow-xl border border-gray-100 p-2 ${item.isSocial ? 'min-w-[180px]' : 'min-w-[240px]'}`}>
-                      {item.isSocial ? (
+                    <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                      <div className={`bg-white rounded-2xl shadow-xl border border-gray-100 p-2 ${item.isSocial ? 'min-w-[180px]' : item.dropdown.length > 6 ? 'min-w-[480px]' : 'min-w-[240px]'}`}>
+                        {item.isSocial ? (
                         <div className="flex justify-around items-center p-2">
                           {item.dropdown.map((sub, sIdx) => (
                             <a
