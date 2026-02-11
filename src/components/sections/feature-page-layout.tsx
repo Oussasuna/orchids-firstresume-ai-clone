@@ -105,11 +105,11 @@ export default function FeaturePageLayout({
         <p className="text-[#555] text-[16px] md:text-[18px] max-w-[680px] mx-auto mb-8 leading-relaxed">
           {heroSubtitle}
         </p>
-        <Link
-          href={heroCta || "#"}
-          className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
-        >
-          {heroCtaText || "Let's Get Started your automatic job applications!"} &nbsp;&rarr;
+          <Link
+            href={heroCta || "https://app.firstresume.ai"}
+            className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
+          >
+            {heroCtaText || "Get Started"} &nbsp;&rarr;
         </Link>
       </section>
 
