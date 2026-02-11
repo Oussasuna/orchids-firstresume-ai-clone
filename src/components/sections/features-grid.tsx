@@ -3,118 +3,112 @@ import Image from 'next/image';
 
 const features = [
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/6707642933bad5f9eb835c84_10-6.svg",
-    title: "AI-Powered Resume Optimization",
-    description: "Create tailored, ATS-friendly resumes in seconds",
-    linkText: "Learn more",
-    linkHref: "#"
+    title: 'AI auto add job',
+    description: 'Tell AI the job you want to apply to (or search on FirstResume), AI does the rest.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909cee02cee4c3dfd8d0d18_Untitled_20presentation_2-16.png',
   },
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/670764292aeefc910afc69c9_11-7.svg",
-    title: "Automatic Cover Letter Generation",
-    description: "Craft compelling cover letters with ease",
-    linkText: "Learn more",
-    linkHref: "#"
+    title: 'Auto job summarisation',
+    description: 'FirstResume automatically extracts all the important information.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d5264f87b6914e1e9be1_20251104_20Firstresume_20-17.png',
   },
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/670764291b65c9ab3a7a240f_12-8.svg",
-    title: "Tailored Outreach Emails",
-    description: "Generate personalized emails for various situations",
-    linkText: "Learn more",
-    linkHref: "#"
+    title: 'Compatibility analysis',
+    description: 'Analyzes how compatible you are with the job and how to improve.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d5265d40fb17708d679d_20251104_20Firstresume_20-18.png',
   },
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/670764299d45c69ea2c675b9_13-9.svg",
-    title: "Comprehensive Interview Preparation",
-    description: "Get custom questions, tips, and sample answers",
-    linkText: "Learn more",
-    linkHref: "#"
+    title: 'AI resume builder',
+    description: 'AI edits your resume with perfect keywords tailored to the job.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d526fca6afd2195fb75f_20251104_20Firstresume_20-19.png',
   },
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/670764296b94f04ca50c2f67_14-5.svg",
-    title: "Job-Specific Concept Explanations",
-    description: "Understand key terms and requirements quickly",
-    linkText: "Learn more",
-    linkHref: "#"
+    title: 'Cover letter generator',
+    description: 'Personalised cover letter based on your profile and the job you are applying to.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909dc9c3e873d32dae9fd3f_20251104_20Firstresume_20-20.png',
   },
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/67076429723ab354cdcd8dad_15-10.svg",
-    title: "Smart Application Tracking",
-    description: "Organize your job search effortlessly",
-    linkText: "Learn more",
-    linkHref: "#"
+    title: 'Outreach email writer',
+    description: 'Outreach and follow up emails for when you apply through email.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d526c6a52d15e4ccdf95_20251104_20Firstresume_20-21.png',
   },
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/67076429e56d6e06e99a9043_16-11.svg",
-    title: "Job Information Extraction",
-    description: "View job details at a glance for easy decision-making",
-    linkText: "Learn more",
-    linkHref: "#"
+    title: 'AI company research',
+    description: 'The latest news and information about the company that you are applying to.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d52640f06b58b946bbe1_20251104_20Firstresume_20-22.png',
   },
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/6707642933bad5f9eb835c84_10-6.svg", // Reusing icon as fallback if specific one not found
-    title: "Profile-Job Match Analysis",
-    description: "Identify your strengths, weaknesses, and areas for improvement",
-    linkText: "Learn more",
-    linkHref: "#"
+    title: 'Interview prep',
+    description: 'Job specific interview questions that you will likely be asked.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d52639931bfc5751f988_20251104_20Firstresume_20-23.png',
   },
   {
-    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/svgs/67076429e56d6e06e99a9043_16-11.svg", // Reusing icon for ATS optimized docs
-    title: "ATS Optimized Documents",
-    description: "Ensure your resume passes Applicant Tracking Systems",
-    linkText: "Learn more",
-    linkHref: "#"
-  }
+    title: 'Action checklist',
+    description: 'A step-by-step guide for each stage of your job application',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d5262cee4c3dfd8faf40_20251104_20Firstresume_20-24.png',
+  },
+  {
+    title: 'Auto application tracker',
+    description: 'All your job applications will be neatly saved in a dashboard.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d526fbd4396f516f9e83_20251104_20Firstresume_20-25.png',
+  },
+  {
+    title: 'Career pathfinder',
+    description: 'Career Pathfinder is here to give you some ideas if you are confused.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d52657b1e1375f31a292_20251104_20Firstresume_20-26.png',
+  },
+  {
+    title: 'Job role explanation',
+    description: 'AI researches details that you need to know about the job position.',
+    image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909d526a5a17d34fde5dd3c_20251104_20Firstresume_20-27.png',
+  },
 ];
 
 export default function FeaturesGrid() {
   return (
-    <section className="py-[100px] bg-white">
-      <div className="container mx-auto px-6 max-w-[1200px]">
-        <div className="text-center mb-[60px]">
-          <p className="text-[#0099ff] text-[14px] font-bold uppercase tracking-wider mb-2">Features</p>
-          <h2 className="text-[42px] font-extrabold text-[#1a1a1a] leading-[1.2] max-w-[600px] mx-auto text-balance">
-            Everything you need to land your dream job.
+    <section className="bg-white py-[80px] lg:py-[120px] px-6">
+      <div className="max-w-[1200px] mx-auto">
+        <div className="mb-[64px]">
+          <span className="text-[#00A3FF] font-bold text-[14px] leading-[1.4] mb-3 block">
+            Features
+          </span>
+          <h2 className="text-[32px] md:text-[42px] font-bold leading-[1.2] tracking-[-0.02em] text-[#000000] mb-6">
+            Everything your students need to succeed.
           </h2>
+          <p className="text-[#666666] text-[18px] md:text-[20px] leading-[1.6] max-w-[800px]">
+            FirstResume supercharges your students' career success with industry know-hows and end-to-end automations for every step on their job hunt journey, from search to offer.
+          </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12">
           {features.map((feature, index) => (
-            <div 
-              key={index} 
-              className="bg-[#f9f9f7] p-10 rounded-[12px] flex flex-col items-start min-h-[340px] transition-transform duration-200 hover:-translate-y-1"
-            >
-              <div className="mb-8 h-[36px] w-[36px] relative flex items-center justify-center">
-                <Image 
-                  src={feature.icon} 
-                  alt={feature.title} 
-                  width={36} 
-                  height={36} 
-                  className="object-contain"
-                />
-              </div>
-              <h3 className="text-[20px] font-bold text-[#1a1a1a] mb-4 leading-tight">
+            <div key={index} className="flex flex-col group">
+              <h3 className="text-[18px] font-bold leading-[1.4] text-[#000000] mb-5">
                 {feature.title}
               </h3>
-              <p className="text-[#666666] text-[16px] leading-[1.6] mb-8 flex-grow">
+              <div className="relative mb-5 overflow-hidden rounded-[16px] border border-[#E5E7EB] shadow-soft transition-transform duration-300 hover:scale-[1.02]">
+                <Image
+                  src={feature.image}
+                  alt={feature.title}
+                  width={400}
+                  height={250}
+                  className="w-full h-auto object-cover"
+                  priority={index < 3}
+                />
+              </div>
+              <p className="text-[#666666] text-[16px] leading-[1.5]">
                 {feature.description}
               </p>
-              <a 
-                href={feature.linkHref} 
-                className="text-[#0099ff] text-[14px] font-semibold hover:underline"
-              >
-                {feature.linkText}
-              </a>
             </div>
           ))}
         </div>
 
-        <div className="flex justify-center mt-6">
-          <a 
-            href="https://app.firstresume.ai" 
-            className="bg-[#1a1a1a] text-white px-[32px] py-[14px] rounded-full font-bold text-[16px] hover:bg-black transition-colors"
+        <div className="mt-16 flex justify-center">
+          <a
+            href="https://app.firstresume.ai"
+            className="inline-flex items-center justify-center bg-[#111111] text-[#ffffff] px-[32px] py-[14px] rounded-full font-semibold text-[16px] transition-opacity hover:opacity-90"
           >
-            Get Started Today
+            Give us a call
           </a>
         </div>
       </div>

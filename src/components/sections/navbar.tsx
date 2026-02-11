@@ -5,8 +5,8 @@ import Image from "next/image";
 import { ChevronDown, Menu, X } from "lucide-react";
 
 const Navbar = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -16,167 +16,193 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const logoAsset = "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/68b9090815615209acfcecb0_Firstresume_20Logo_20with-1.png";
-  const twitterIcon = "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/67174bb23e82a55c540728a0_twitter-2.avif";
-  const instagramIcon = "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/67174bc389304f4be072fe4e_instagram-3.avif";
-  const discordIcon = "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/67174bb2c0a7cbe6e618638e_discord-4.avif";
+  const navItems = [
+    { name: "For Universities", href: "/academia", active: true },
+    {
+      name: "Features",
+      href: "#",
+      dropdown: [
+        { name: "AI Resume Builder", href: "/features/ai-resume-builder" },
+        { name: "AI Cover Letter Generator", href: "/features/ai-cover-letter-generator" },
+      ],
+    },
+    {
+      name: "Resources",
+      href: "#",
+      dropdown: [
+        { name: "About", href: "/about" },
+        { name: "Blog", href: "/blog" },
+        { name: "Ultimate Job Hunt Guide (Free download)", href: "#" },
+        { name: "Career Glossary", href: "/glossary" },
+        { name: "Interview Question Bank", href: "/question-bank" },
+        { name: "Contact Us", href: "/contact-us" },
+        { name: "Discounts", href: "/discounts" },
+        { name: "FirstResume Ambassador Program (Coming soon)", href: "#" },
+      ],
+    },
+    { name: "Pricing", href: "/pricing" },
+    {
+      name: "Join our communities",
+      href: "#",
+      isSocial: true,
+      dropdown: [
+        {
+          name: "Twitter",
+          href: "https://x.com/firstresumeai",
+          icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/67174bb23e82a55c540728a0_twitter-2.avif",
+        },
+        {
+          name: "Instagram",
+          href: "https://www.instagram.com/firstresume_ai/",
+          icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/67174bc389304f4be072fe4e_instagram-3.avif",
+        },
+        {
+          name: "Discord",
+          href: "https://discord.gg/FXkNtWPG3B",
+          icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/67174bb2c0a7cbe6e618638e_discord-4.avif",
+        },
+      ],
+    },
+  ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-[100] transition-all duration-300">
-      <div className="max-w-[1400px] mx-auto pt-2 px-4 md:px-6">
-        <div 
-          className={`flex items-center justify-between h-[64px] px-6 md:px-10 rounded-full transition-all duration-300 ${
-            scrolled 
-            ? "bg-white/90 backdrop-blur-md shadow-[0_2px_20px_0_rgba(0,0,0,0.1)] py-2 border border-white/50" 
-            : "bg-white shadow-[0_4px_20px_rgba(0,0,0,0.05)] py-2"
-          }`}
-        >
-          {/* Logo */}
-          <a href="/" className="relative h-[43px] w-[172px] flex-shrink-0">
-            <Image 
-              src={logoAsset} 
-              alt="FirstResume Logo" 
-              fill
-              className="object-contain"
-              priority
-            />
-          </a>
+    <div
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 flex justify-center items-center py-2.5 px-4 h-[74px]`}
+    >
+      <div
+        className={`flex items-center justify-between w-full max-w-[1400px] h-[64px] px-10 transition-all duration-300 rounded-[1000px] ${
+          scrolled
+            ? "bg-white/90 backdrop-blur-md shadow-[0_2px_20px_0_rgba(0,0,0,0.1)]"
+            : "bg-white/60 backdrop-blur-sm shadow-[0_2px_20px_0_rgba(0,0,0,0.1)]"
+        }`}
+      >
+        {/* Logo */}
+        <a href="/" className="flex-shrink-0 relative w-[172px] h-[43px]">
+          <Image
+            src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/68b9090815615209acfcecb0_Firstresume_20Logo_20with-1.png"
+            alt="FirstResume logo"
+            fill
+            className="object-contain rounded-xl"
+            priority
+          />
+        </a>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center space-x-1">
-            <a 
-              href="/academia" 
-              className="px-4 py-2 text-[14px] font-medium text-brand-black hover:text-accent transition-colors"
-            >
-              For Universities
-            </a>
-
-            {/* Features Dropdown */}
-            <div className="relative group">
-              <button className="flex items-center px-4 py-2 text-[14px] font-medium text-brand-black group-hover:text-accent transition-colors">
-                Features
-                <ChevronDown className="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" />
-              </button>
-              <div className="absolute left-1/2 -translate-x-1/2 top-full hidden group-hover:block pt-2">
-                <div className="bg-white rounded-[12px] shadow-[0_8px_30px_rgba(0,0,0,0.12)] border border-border p-4 w-[520px] animate-in fade-in slide-in-from-top-2 duration-200">
-                  <div className="grid grid-cols-2 gap-x-4">
-                    <div className="flex flex-col">
-                      <a href="/features/auto-apply" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Auto Apply</a>
-                      <a href="/features/one-click-apply" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">One Click Apply</a>
-                      <a href="/features/job-application-tracker" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Job Application Tracker</a>
-                      <a href="/features/dynamic-emails" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Dynamic Emails</a>
-                      <a href="/features/cv-improvements" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">CV Improvements</a>
-                      <a href="/features/exclude-companies" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Exclude Companies</a>
-                      <a href="/features/job-aggregator" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Job Posting Aggregator</a>
-                      <a href="/features/job-matching" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Job Matching</a>
-                    </div>
-                    <div className="flex flex-col">
-                      <a href="/features/job-filtering" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Job Filtering</a>
-                      <a href="/features/email-finder" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Email Finder</a>
-                      <a href="/features/linkedin-auto-apply" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">LinkedIn Apply Extension</a>
-                      <a href="/features/ai-question-answering" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI Question Answering</a>
-                      <a href="/features/ai-cv-checker" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI CV Checker</a>
-                      <a href="/features/ai-cv-builder" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI CV Builder</a>
-                      <a href="/features/ai-cover-letter-generator" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI Cover Letter Generator</a>
-                      <a href="/features/ai-mock-interview" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI Mock Interview</a>
+        {/* Desktop Navigation */}
+        <nav className="hidden lg:flex items-center space-x-1">
+          {navItems.map((item, idx) => (
+            <div key={idx} className="relative group">
+              {item.dropdown ? (
+                <div className="flex items-center px-2.5 py-1.5 cursor-pointer rounded-md hover:bg-black/5 transition-colors">
+                  <span className="text-[14px] font-medium text-[#050505] mr-1">
+                    {item.name}
+                  </span>
+                  <ChevronDown className="w-4 h-4 text-[#050505] transition-transform duration-200 group-hover:rotate-180" />
+                  
+                  {/* Dropdown Menu */}
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                    <div className={`bg-white rounded-2xl shadow-xl border border-gray-100 p-2 ${item.isSocial ? 'min-w-[180px]' : 'min-w-[240px]'}`}>
+                      {item.isSocial ? (
+                        <div className="flex justify-around items-center p-2">
+                          {item.dropdown.map((sub, sIdx) => (
+                            <a
+                              key={sIdx}
+                              href={sub.href}
+                              className="p-2 hover:scale-110 transition-transform"
+                            >
+                              <img src={sub.icon} alt={sub.name} className="w-8 h-8 rounded-lg" />
+                            </a>
+                          ))}
+                        </div>
+                      ) : (
+                        item.dropdown.map((sub, sIdx) => (
+                          <a
+                            key={sIdx}
+                            href={sub.href}
+                            className="block px-4 py-3 text-[14px] text-gray-700 hover:bg-gray-50 hover:text-black rounded-xl transition-colors whitespace-nowrap"
+                          >
+                            {sub.name}
+                          </a>
+                        ))
+                      )}
                     </div>
                   </div>
                 </div>
-              </div>
+              ) : (
+                <a
+                  href={item.href}
+                  className={`px-3 py-1.5 text-[14px] font-medium transition-colors rounded-md hover:bg-black/5 ${
+                    item.active ? "text-[#050505]" : "text-[#333333]"
+                  }`}
+                >
+                  {item.name}
+                </a>
+              )}
             </div>
+          ))}
+        </nav>
 
-            {/* Resources Dropdown */}
-            <div className="relative group">
-              <button className="flex items-center px-4 py-2 text-[14px] font-medium text-brand-black group-hover:text-accent transition-colors">
-                Resources
-                <ChevronDown className="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" />
-              </button>
-              <div className="absolute left-0 top-full hidden group-hover:block pt-2">
-                <div className="bg-white rounded-[12px] shadow-soft border border-border p-2 w-[280px] animate-in fade-in slide-in-from-top-2 duration-200">
-                  <a href="/about" className="block px-4 py-2 text-[14px] hover:bg-muted rounded-md transition-colors">About</a>
-                  <a href="/blog" className="block px-4 py-2 text-[14px] hover:bg-muted rounded-md transition-colors">Blog</a>
-                  <a href="https://www.firstresume.ai/post/ultimate-job-hunt-guide-and-checklist" className="block px-4 py-2 text-[14px] hover:bg-muted rounded-md transition-colors">Ultimate Job Hunt Guide</a>
-                  <a href="/glossary" className="block px-4 py-2 text-[14px] hover:bg-muted rounded-md transition-colors">Career Glossary</a>
-                  <a href="/question-bank" className="block px-4 py-2 text-[14px] hover:bg-muted rounded-md transition-colors">Interview Question Bank</a>
-                </div>
-              </div>
-            </div>
-
-            <a 
-              href="/pricing" 
-              className="px-4 py-2 text-[14px] font-medium text-brand-black hover:text-accent transition-colors"
-            >
-              Pricing
-            </a>
-
-            {/* Communities Dropdown */}
-            <div className="relative group">
-              <button className="flex items-center px-4 py-2 text-[14px] font-medium text-brand-black group-hover:text-accent transition-colors">
-                Join our communities
-                <ChevronDown className="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" />
-              </button>
-              <div className="absolute right-0 top-full hidden group-hover:block pt-2">
-                <div className="bg-white rounded-[12px] shadow-soft border border-border p-4 w-auto flex items-center justify-center space-x-4 animate-in fade-in slide-in-from-top-2 duration-200">
-                  <a href="https://x.com/firstresumeai" className="hover:opacity-80 transition-opacity">
-                    <Image src={twitterIcon} alt="Twitter" width={32} height={32} />
-                  </a>
-                  <a href="https://www.instagram.com/firstresume_ai/" className="hover:opacity-80 transition-opacity">
-                    <Image src={instagramIcon} alt="Instagram" width={32} height={32} />
-                  </a>
-                  <a href="https://discord.gg/FXkNtWPG3B" className="hover:opacity-80 transition-opacity">
-                    <Image src={discordIcon} alt="Discord" width={32} height={32} />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </nav>
-
-          {/* CTAs */}
-          <div className="flex items-center space-x-4">
-            <a 
-              href="https://app.firstresume.ai" 
-              className="hidden md:flex bg-primary text-primary-foreground text-[16px] font-semibold px-8 h-[44px] items-center justify-center rounded-full hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
-            >
-              Get Started
-            </a>
-
-            {/* Mobile Menu Toggle */}
-            <button 
-              className="lg:hidden p-2 text-brand-black"
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-            >
-              {isMenuOpen ? <X /> : <Menu />}
-            </button>
-          </div>
+        {/* CTA Button */}
+        <div className="hidden lg:block">
+          <a
+            href="https://app.firstresume.ai"
+            className="bg-[#111111] text-white px-6 py-3 rounded-full text-[14px] font-semibold hover:opacity-90 transition-opacity"
+          >
+            Get Started
+          </a>
         </div>
+
+        {/* Mobile Menu Button */}
+        <button
+          className="lg:hidden p-2 text-black"
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+        >
+          {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </button>
       </div>
 
       {/* Mobile Menu Overlay */}
-      {isMenuOpen && (
-        <div className="lg:hidden fixed inset-0 top-[84px] bg-white z-[90] p-6 animate-in fade-in slide-in-from-bottom-4">
-          <ul className="flex flex-col space-y-4 text-center">
-            <li><a href="/academia" className="text-[18px] font-semibold block py-2" onClick={() => setIsMenuOpen(false)}>For Universities</a></li>
-            <li><a href="/features/ai-resume-builder" className="text-[18px] font-semibold block py-2" onClick={() => setIsMenuOpen(false)}>Features</a></li>
-            <li><a href="/pricing" className="text-[18px] font-semibold block py-2" onClick={() => setIsMenuOpen(false)}>Pricing</a></li>
-            <li><a href="/blog" className="text-[18px] font-semibold block py-2" onClick={() => setIsMenuOpen(false)}>Blog</a></li>
-            <li className="pt-6">
-              <a 
-                href="https://app.firstresume.ai" 
-                className="bg-primary text-primary-foreground text-[18px] font-bold py-4 px-10 rounded-full inline-block w-full"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Get Started
-              </a>
-            </li>
-            <li className="pt-10 flex justify-center space-x-8">
-              <a href="https://x.com/firstresumeai"><Image src={twitterIcon} alt="Twitter" width={40} height={40} /></a>
-              <a href="https://www.instagram.com/firstresume_ai/"><Image src={instagramIcon} alt="Instagram" width={40} height={40} /></a>
-              <a href="https://discord.gg/FXkNtWPG3B"><Image src={discordIcon} alt="Discord" width={40} height={40} /></a>
-            </li>
-          </ul>
+      {mobileMenuOpen && (
+        <div className="absolute top-full left-4 right-4 mt-2 bg-white rounded-2xl shadow-2xl border border-gray-100 lg:hidden overflow-hidden max-h-[80vh] overflow-y-auto">
+          <div className="flex flex-col p-4 space-y-4">
+            {navItems.map((item, idx) => (
+              <div key={idx} className="flex flex-col">
+                <div className="font-semibold text-gray-900 py-2 border-b border-gray-50 flex justify-between items-center">
+                  {item.name}
+                </div>
+                {item.dropdown && !item.isSocial && (
+                  <div className="pl-4 flex flex-col space-y-2 mt-2">
+                    {item.dropdown.map((sub, sIdx) => (
+                      <a
+                        key={sIdx}
+                        href={sub.href}
+                        className="text-[14px] text-gray-600 py-1"
+                      >
+                        {sub.name}
+                      </a>
+                    ))}
+                  </div>
+                )}
+                {item.isSocial && item.dropdown && (
+                   <div className="flex space-x-4 mt-2 py-2">
+                      {item.dropdown.map((sub, sIdx) => (
+                        <a key={sIdx} href={sub.href}>
+                          <img src={sub.icon} alt={sub.name} className="w-8 h-8 rounded-lg" />
+                        </a>
+                      ))}
+                   </div>
+                )}
+              </div>
+            ))}
+            <a
+              href="https://app.firstresume.ai"
+              className="bg-[#111111] text-white w-full py-4 rounded-xl text-center font-bold text-[16px]"
+            >
+              Get Started
+            </a>
+          </div>
         </div>
       )}
-    </header>
+    </div>
   );
 };
 
