@@ -1,41 +1,251 @@
-import FeaturePageLayout from "@/components/sections/feature-page-layout";
+import React from "react";
+import Image from "next/image";
 import Link from "next/link";
+import { Mail, Star, LayoutDashboard } from "lucide-react";
 
 export default function OneClickApplyPage() {
   return (
-    <FeaturePageLayout
-      heroTitle="Apply with one click to every job"
-      heroSubtitle="FirstResume collects jobs that match your profile and finds the best way to apply. If you don't want to apply automatically you can still evaluate every opportunity and apply with a single click."
-      screenshotPlaceholder="Job detail card — Project Controls Manager at SCS Engineers, Date Matched, Company, Location (Remote, Belgium), Score 68.72%, Timeline with email status"
-      infoBar="Find more details for each job in a single dashboard. Send an email to a company with a single click."
-      sections={[
-        {
-          title: "Screen Every Job And Apply With A Single Click",
-          description: "In a single platform you can find all the important details. You can manually apply with a single click. You can rate the job matches.",
-          imageSide: "right",
-          imagePlaceholder: "One-click apply dashboard with job details",
-        },
-      ]}
-      infoCards={[
-        {
-          title: "Send emails with one click",
-          description: "Rate your job matches and organize your job search all from one dashboard.",
-        },
-      ]}
-      afterSections={
-        <section className="max-w-[1100px] mx-auto px-6 pb-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e5e5e5]">
-              <h4 className="font-bold text-[15px] text-[#1a1a1a] mb-2">Rate your job matches</h4>
-              <p className="text-[#666] text-[13px]">Easily evaluate each opportunity with a rating system to keep track of your preferences.</p>
+    <div className="bg-white min-h-screen">
+      {/* ─── Hero Section ─── */}
+      <section className="relative pt-[120px] pb-0 overflow-hidden bg-white">
+        <div className="max-w-[1200px] mx-auto px-6 relative z-10">
+          <div className="flex flex-col lg:flex-row items-center gap-[60px]">
+            {/* Left: Text */}
+            <div className="w-full lg:w-1/2">
+              <div className="max-w-[560px]">
+                <span className="inline-block text-[14px] font-semibold text-[#555555] mb-4 tracking-wide uppercase">
+                  For more senior profiles
+                </span>
+                <h1 className="text-[40px] md:text-[48px] font-extrabold leading-[1.1] text-black mb-6 tracking-[-0.02em]">
+                  Review every job and apply with one click
+                </h1>
+
+                {/* Feature bullet points */}
+                <div className="space-y-4 mb-10">
+                  <div className="flex items-start gap-3">
+                    <div className="w-6 h-6 rounded-full bg-black flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M20 6L9 17l-5-5" />
+                      </svg>
+                    </div>
+                    <span className="text-[16px] text-[#333333] leading-[1.5]">
+                      On a single platform, you can find all the important details
+                    </span>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="w-6 h-6 rounded-full bg-black flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M20 6L9 17l-5-5" />
+                      </svg>
+                    </div>
+                    <span className="text-[16px] text-[#333333] leading-[1.5]">
+                      You can manually apply with a single click
+                    </span>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="w-6 h-6 rounded-full bg-black flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M20 6L9 17l-5-5" />
+                      </svg>
+                    </div>
+                    <span className="text-[16px] text-[#333333] leading-[1.5]">
+                      You can rate the job matches
+                    </span>
+                  </div>
+                </div>
+
+                <Link
+                  href="https://app.firstresume.ai"
+                  className="inline-flex items-center justify-center bg-black text-white px-8 py-[14px] rounded-[8px] font-semibold text-[18px] transition-all hover:opacity-90 hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.1)] group"
+                >
+                  Get Started
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="ml-2 transition-transform group-hover:translate-x-1"
+                  >
+                    <path d="M5 12h14m-7-7 7 7-7 7" />
+                  </svg>
+                </Link>
+              </div>
             </div>
-            <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e5e5e5]">
-              <h4 className="font-bold text-[15px] text-[#1a1a1a] mb-2">Organize your job search</h4>
-              <p className="text-[#666] text-[13px]">Keep everything structured with a single dashboard showing all job details and application status.</p>
+
+            {/* Right: Screenshot */}
+            <div className="w-full lg:w-1/2">
+              <div className="relative">
+                <div
+                  className="absolute top-[40%] left-1/2 -translate-x-1/2 w-[110%] h-[60%] bg-[#AAB4C4] opacity-40 rounded-[20px] -z-10"
+                  style={{ filter: "blur(2px)" }}
+                />
+                <div className="relative shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-[12px] overflow-hidden bg-white border border-[#E2E8F0]">
+                  <Image
+                    src="https://www.loopcv.pro/assets/images/screens/manual.webp"
+                    alt="One-click apply dashboard showing job details"
+                    width={600}
+                    height={400}
+                    className="w-full h-auto object-cover"
+                    priority
+                  />
+                </div>
+              </div>
             </div>
           </div>
-        </section>
-      }
-    />
+        </div>
+      </section>
+
+      {/* ─── Dashboard Info Bar ─── */}
+      <section className="py-[60px] bg-white">
+        <div className="max-w-[1140px] mx-auto px-6">
+          <div className="bg-white border border-[#E2E8F0] shadow-[0_10px_30px_rgba(0,0,0,0.05)] rounded-[12px] py-10 px-8 text-center">
+            <h3 className="text-[20px] md:text-[24px] font-bold text-black leading-[1.4] mb-1">
+              Find more details for each job in a single dashboard
+            </h3>
+            <p className="text-[18px] text-[#555555] leading-[1.6]">
+              Send an email to a company with a single click
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Main Feature Section ─── */}
+      <section className="py-[80px] bg-white">
+        <div className="max-w-[1200px] mx-auto px-6">
+          <div className="flex flex-col lg:flex-row items-center gap-[60px]">
+            {/* Left: Screenshot */}
+            <div className="w-full lg:w-1/2">
+              <div className="rounded-[12px] overflow-hidden border border-[#e2e8f0] shadow-[0_10px_30px_rgba(0,0,0,0.05)]">
+                <Image
+                  src="https://www.loopcv.pro/assets/images/screens/manual.webp"
+                  alt="Dashboard showing job application details"
+                  width={600}
+                  height={400}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+            </div>
+
+            {/* Right: Content */}
+            <div className="w-full lg:w-1/2">
+              <div className="max-w-[540px]">
+                <h2 className="text-[32px] md:text-[38px] font-bold leading-[1.2] text-black mb-6 tracking-[-0.02em]">
+                  Screen Every Job And Apply With A Single Click
+                </h2>
+                <p className="text-[18px] leading-[1.7] text-[#555555] mb-8">
+                  In a single platform you can find all the important details. You can manually apply with a single click. You can rate the job matches.
+                </p>
+                <Link
+                  href="https://app.firstresume.ai"
+                  className="inline-flex items-center justify-center bg-black text-white px-8 py-[14px] rounded-[8px] font-semibold text-[16px] transition-all hover:opacity-90 hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.1)]"
+                >
+                  Start today
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── 3 Feature Cards ─── */}
+      <section className="py-[80px] bg-white">
+        <div className="max-w-[1200px] mx-auto px-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Card 1: Send emails with one click */}
+            <div className="bg-white rounded-[12px] p-8 border border-[#e2e8f0] shadow-[0_10px_30px_rgba(0,0,0,0.05)] hover:shadow-[0_15px_40px_rgba(0,0,0,0.08)] transition-shadow">
+              <div className="w-12 h-12 mb-6 flex items-center justify-center bg-[#F0F2F5] rounded-[10px]">
+                <Mail size={24} strokeWidth={2} className="text-black" />
+              </div>
+              <h3 className="text-[20px] font-bold text-black leading-[1.3] mb-3">
+                Send emails with one click
+              </h3>
+              <p className="text-[16px] text-[#555555] leading-[1.6]">
+                FirstResume identifies company emails and with one click you can apply. If you want to spend a little more time reviewing the job, you can do it with the 2-step process.
+              </p>
+            </div>
+
+            {/* Card 2: Rate your job matches */}
+            <div className="bg-white rounded-[12px] p-8 border border-[#e2e8f0] shadow-[0_10px_30px_rgba(0,0,0,0.05)] hover:shadow-[0_15px_40px_rgba(0,0,0,0.08)] transition-shadow">
+              <div className="w-12 h-12 mb-6 flex items-center justify-center bg-[#F0F2F5] rounded-[10px]">
+                <Star size={24} strokeWidth={2} className="text-black" />
+              </div>
+              <h3 className="text-[20px] font-bold text-black leading-[1.3] mb-3">
+                Rate your job matches
+              </h3>
+              <p className="text-[16px] text-[#555555] leading-[1.6]">
+                By rating job postings, you help our search algorithm find you even better matches tailored to your preferences and career goals.
+              </p>
+            </div>
+
+            {/* Card 3: Organize your job search */}
+            <div className="bg-white rounded-[12px] p-8 border border-[#e2e8f0] shadow-[0_10px_30px_rgba(0,0,0,0.05)] hover:shadow-[0_15px_40px_rgba(0,0,0,0.08)] transition-shadow">
+              <div className="w-12 h-12 mb-6 flex items-center justify-center bg-[#F0F2F5] rounded-[10px]">
+                <LayoutDashboard size={24} strokeWidth={2} className="text-black" />
+              </div>
+              <h3 className="text-[20px] font-bold text-black leading-[1.3] mb-3">
+                Organize your job search
+              </h3>
+              <p className="text-[16px] text-[#555555] leading-[1.6]">
+                All interesting positions from multiple job boards can be saved in our dashboard so you can evaluate them later and stay organized.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Black CTA Banner ─── */}
+      <section className="bg-black py-[80px] lg:py-[100px]">
+        <div className="max-w-[1140px] mx-auto px-6">
+          <div className="flex flex-col items-center text-center">
+            <h2 className="text-white text-[28px] md:text-[36px] font-bold leading-[1.3] mb-6 max-w-[800px]">
+              Still Not Convinced? Start With A Free Account!
+            </h2>
+            <p className="text-white text-[16px] md:text-[18px] leading-[1.6] mb-10 max-w-[850px] opacity-90">
+              FirstResume users get on average 50% more interviews and save 10 hours per week.
+              <br className="hidden md:block" />
+              Start automating your job search today.
+            </p>
+            <div className="mb-6">
+              <Link
+                href="https://app.firstresume.ai"
+                className="inline-block bg-[#aab4c4] hover:bg-[#99a5b8] text-black font-semibold text-[16px] px-[32px] py-[14px] rounded-[8px] transition-colors duration-200"
+              >
+                Start Free Trial
+              </Link>
+            </div>
+            <p className="text-white text-[14px] opacity-80">
+              No credit card required
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Pre-Footer CTA ─── */}
+      <section className="bg-[#F0F2F5] py-[100px] text-center px-6">
+        <div className="max-w-[800px] mx-auto">
+          <h2 className="text-[36px] md:text-[42px] font-bold text-black mb-10 leading-tight tracking-[-0.02em]">
+            FirstResume Helps You Find A Job Faster
+          </h2>
+          <Link
+            href="https://app.firstresume.ai"
+            className="inline-flex items-center justify-center bg-black text-white px-8 py-[14px] rounded-[8px] font-semibold text-[16px] transition-all hover:opacity-90 group"
+          >
+            Join the FirstResume community
+            <svg
+              className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </Link>
+        </div>
+      </section>
+    </div>
   );
 }
