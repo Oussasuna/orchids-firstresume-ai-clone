@@ -9,7 +9,7 @@ export default function JobFilteringPage() {
       infoBar="For every job search (Loop) that you create you can exclude one or more companies."
       sections={[
         {
-          title: "With Loopcv You Set Your Own Rules",
+          title: "With FirstResume You Set Your Own Rules",
           description: "You exclude the companies you don't want. We never apply to those companies. You can add or remove companies any time.",
           imageSide: "right",
           imagePlaceholder: "Rules and filtering settings panel",
