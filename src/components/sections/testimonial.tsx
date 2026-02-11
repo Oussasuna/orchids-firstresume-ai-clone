@@ -62,11 +62,6 @@ export default function TestimonialSection() {
         {/* Content from subsequent section would follow here */}
       </div>
 
-      <style jsx global>{`
-        .text-balance {
-          text-wrap: balance;
-        }
-      `}</style>
     </section>
   );
 }
