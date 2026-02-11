@@ -22,7 +22,7 @@ const faqItems = [
   },
   {
     question: "How can I start an AI Mock Interview?",
-    answer: "Log in to your Loopcv dashboard, find a job match that interests you, and click the Mock Interview button. It's that simple — you can practice as many times as you need.",
+    answer: "Log in to your FirstResume dashboard, find a job match that interests you, and click the Mock Interview button. It's that simple — you can practice as many times as you need.",
   },
 ];
 
@@ -64,7 +64,7 @@ export default function AiMockInterviewPage() {
           AI Mock Interview
         </h1>
         <p className="text-[#555] text-[16px] md:text-[18px] max-w-[680px] mx-auto mb-8 leading-relaxed">
-          Enhance your interview preparation with the AI Mock Interview, available directly in your Loopcv dashboard. For every job match, you can instantly launch a simulated interview tailored to the role you are applying for. Answer role-specific and behavioral questions, practice as many times as you need, and receive instant feedback to refine your skills.
+          Enhance your interview preparation with the AI Mock Interview, available directly in your FirstResume dashboard. For every job match, you can instantly launch a simulated interview tailored to the role you are applying for. Answer role-specific and behavioral questions, practice as many times as you need, and receive instant feedback to refine your skills.
         </p>
         <Link
           href="#"
@@ -86,7 +86,7 @@ export default function AiMockInterviewPage() {
         {/* Steps with connected circles */}
         <div className="flex items-start justify-center gap-0">
           {[
-            { num: 1, text: "Log in to your Loopcv account to access your dashboard" },
+            { num: 1, text: "Log in to your FirstResume account to access your dashboard" },
             { num: 2, text: "Find the job match that interests you" },
             { num: 3, text: "Start your AI Mock Interview and practice for success" },
           ].map((step, i) => (
@@ -153,13 +153,13 @@ export default function AiMockInterviewPage() {
           <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="text-white"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 12h14M12 5l7 7-7 7" /></svg>
         </div>
         <h2 className="text-[28px] md:text-[36px] font-extrabold text-[#1a1a1a] mb-6">
-          Loopcv Helps <span className="underline decoration-[#FFD700] decoration-4 underline-offset-4">You</span> Find A Job Faster
+          FirstResume Helps <span className="underline decoration-[#FFD700] decoration-4 underline-offset-4">You</span> Find A Job Faster
         </h2>
         <Link
           href="#"
           className="inline-flex items-center bg-[#1a1a1a] text-white px-8 py-3.5 rounded-full font-semibold text-[15px] hover:bg-[#333] transition-colors"
         >
-          Join the Loopcv community &nbsp;&rarr;
+          Join the FirstResume community &nbsp;&rarr;
         </Link>
       </section>
     </div>
