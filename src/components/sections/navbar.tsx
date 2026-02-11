@@ -57,10 +57,30 @@ const Navbar = () => {
                 Features
                 <ChevronDown className="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" />
               </button>
-              <div className="absolute left-0 top-full hidden group-hover:block pt-2">
-                <div className="bg-white rounded-[12px] shadow-soft border border-border p-2 w-[240px] animate-in fade-in slide-in-from-top-2 duration-200">
-                  <a href="/features/ai-resume-builder" className="block px-4 py-2 text-[14px] hover:bg-muted rounded-md transition-colors">AI Resume Builder</a>
-                  <a href="/features/ai-cover-letter-generator" className="block px-4 py-2 text-[14px] hover:bg-muted rounded-md transition-colors">AI Cover Letter Generator</a>
+              <div className="absolute left-1/2 -translate-x-1/2 top-full hidden group-hover:block pt-2">
+                <div className="bg-white rounded-[12px] shadow-[0_8px_30px_rgba(0,0,0,0.12)] border border-border p-4 w-[520px] animate-in fade-in slide-in-from-top-2 duration-200">
+                  <div className="grid grid-cols-2 gap-x-4">
+                    <div className="flex flex-col">
+                      <a href="/features/auto-apply" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Auto Apply</a>
+                      <a href="/features/one-click-apply" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">One Click Apply</a>
+                      <a href="/features/job-application-tracker" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Job Application Tracker</a>
+                      <a href="/features/dynamic-emails" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Dynamic Emails</a>
+                      <a href="/features/cv-improvements" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">CV Improvements</a>
+                      <a href="/features/exclude-companies" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Exclude Companies</a>
+                      <a href="/features/job-aggregator" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Job Posting Aggregator</a>
+                      <a href="/features/job-matching" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Job Matching</a>
+                    </div>
+                    <div className="flex flex-col">
+                      <a href="/features/job-filtering" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Job Filtering</a>
+                      <a href="/features/email-finder" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">Email Finder</a>
+                      <a href="/features/linkedin-auto-apply" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">LinkedIn Apply Extension</a>
+                      <a href="/features/ai-question-answering" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI Question Answering</a>
+                      <a href="/features/ai-cv-checker" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI CV Checker</a>
+                      <a href="/features/ai-cv-builder" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI CV Builder</a>
+                      <a href="/features/ai-cover-letter-generator" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI Cover Letter Generator</a>
+                      <a href="/features/ai-mock-interview" className="block px-3 py-2 text-[13px] hover:bg-[#F5F7FA] rounded-md transition-colors">AI Mock Interview</a>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
