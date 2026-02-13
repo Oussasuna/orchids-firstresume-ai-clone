@@ -25,9 +25,9 @@
 *.pem
 
 # env files
-.env
-.env.local
-.env*.local
+# .env # Removed by Orchids to allow .env files
+# .env.local # Removed by Orchids to allow .env files
+# .env*.local # Removed by Orchids to allow .env files
 
 # debug
 npm-debug.log*
