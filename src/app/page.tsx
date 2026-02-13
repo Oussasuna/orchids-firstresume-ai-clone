@@ -1,5 +1,6 @@
 import Navbar from "@/components/sections/navbar";
 import HeroSection from "@/components/sections/hero";
+import DemoVideo from "@/components/sections/demo-video";
 import ValueProps from "@/components/sections/value-props";
 import TrustedBy from "@/components/sections/trusted-by";
 import HowItWorks from "@/components/sections/how-it-works";
@@ -17,6 +18,7 @@ export default function Home() {
     <>
       <Navbar />
       <HeroSection />
+      <DemoVideo />
       <ValueProps />
       <TrustedBy />
       <HowItWorks />
