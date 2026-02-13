@@ -25,6 +25,7 @@ FirstResumeAI makes this crucial tailoring process quick and effortless, giving 
 3. Tailored, not altered: We tailor your existing information to each job application, emphasizing the most relevant aspects of your background.
 4. Industry-standard practice: Using tools or services to improve your resume is a common and accepted practice, similar to hiring a professional resume writer or career coach.
 5. Employer perspective: Employers expect well-crafted, tailored resumes. They're interested in finding the best match for their position, and a well-presented resume helps them do that.
+6. Cost-effective personalization: Unlike one-off professional editing services, we provide ongoing, job-specific tailoring at a fraction of the cost.
 
 Remember, FirstResume is about empowering you to showcase your true potential effectively. It's a modern solution to the age-old challenge of presenting yourself confidently in a competitive job market.`
   },
@@ -34,11 +35,15 @@ Remember, FirstResume is about empowering you to showcase your true potential ef
   },
   {
     question: "How does FirstResumeAI ensure my resume is ATS-friendly?",
-    answer: "FirstResumeAI uses industry-standard formatting, appropriate keywords extracted from the job description, and a clean easy-to-read layout that ATS systems can parse correctly. This ensures your resume passes initial screenings and reaches human reviewers."
+    answer: "Our AI optimizes your resume by using industry-standard formatting, appropriate keywords from the job description, and a clean, easy-to-read layout that ATS systems can easily parse."
   },
   {
     question: "Is my data secure?",
-    answer: "Yes, we use bank-level encryption to protect your data. We never share your personal information with third parties. Your resume data is stored securely and only accessible by you."
+    answer: "Yes, we use bank-level encryption to protect your personal information and do not share it with third parties."
+  },
+  {
+    question: "Can I edit the AI-generated documents?",
+    answer: "Absolutely! You have full control to review and edit all generated content before using it."
   },
   {
     question: "Can I import my existing LinkedIn profile instead of uploading a resume?",
@@ -47,7 +52,7 @@ Remember, FirstResume is about empowering you to showcase your true potential ef
   {
     question: "Can I save different versions of my resume for future use?",
     answer: "Yes, FirstResumeAI allows you to save multiple versions of your tailored resumes. This feature enables you to quickly access and update previously created resumes for similar job applications in the future."
-  }
+  },
 ];
 
 const FAQSection: React.FC = () => {
@@ -58,9 +63,9 @@ const FAQSection: React.FC = () => {
   };
 
   return (
-    <section className="bg-white py-[80px] md:py-[120px]">
+    <section className="bg-[#f8f7f5] py-[80px] md:py-[120px]">
       <div className="container mx-auto max-w-[1200px] px-6">
-        <h2 className="text-[32px] md:text-[42px] font-bold text-black mb-12 text-center md:text-left">
+        <h2 className="text-[32px] md:text-[42px] font-bold text-black mb-12 text-center">
           Frequently Asked Questions
         </h2>
 
@@ -68,7 +73,7 @@ const FAQSection: React.FC = () => {
           {faqItems.map((item, index) => (
             <div
               key={index}
-              className="bg-[#f8f7f5] rounded-[20px] border border-[#e5e7eb] overflow-hidden transition-all duration-300"
+              className="bg-white rounded-[20px] border border-[#e5e7eb] overflow-hidden transition-all duration-300"
             >
               <button
                 onClick={() => toggle(index)}
