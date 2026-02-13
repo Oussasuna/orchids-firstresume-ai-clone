@@ -2,96 +2,88 @@ import React from 'react';
 import Image from 'next/image';
 
 /**
- * Hero Section Component
- * Cloned based on design instructions: centered H1 about AI question answering,
- * descriptive paragraph, primary CTA button, and a large product screenshot 
- * on a light-patterned background.
+ * Hero component for the AI Mock Interview page.
+ * Features: "Coming Soon" badge, H1 title, descriptive paragraph, and CTA button.
+ * Includes absolute-positioned decorative background SVG shapes.
  */
-const HeroSection: React.FC = () => {
+export default function HeroSection() {
   return (
-    <section className="relative overflow-hidden bg-white pt-[100px] pb-0">
-      {/* Decorative Background Pattern */}
-      <div 
-        className="absolute inset-0 z-0 pointer-events-none opacity-40"
-        style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 10 Q 50 10, 50 50 T 90 90' stroke='%23e8ebf0' fill='transparent' stroke-width='1'/%3E%3C/svg%3E")`,
-          backgroundSize: '400px 400px',
-        }}
-      />
+    <header className="relative w-full overflow-hidden bg-white pt-[60px] pb-[100px] md:pt-[80px] md:pb-[140px]">
+      <div className="container relative mx-auto px-6 text-center">
+        {/* Coming Soon Badge */}
+        <div className="mb-4 flex justify-center">
+          <div className="relative h-[80px] w-[120px] md:h-[100px] md:w-[150px]">
+            <Image
+              src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-loopcv-pro/assets/images/coming_soon-2.png"
+              alt="Coming Soon"
+              fill
+              className="object-contain"
+              priority
+            />
+          </div>
+        </div>
 
-      <div className="container relative z-10">
-        <div className="flex flex-col items-center text-center max-w-[1140px] mx-auto px-[15px]">
-          {/* Main Heading */}
-          <h1 
-            data-aos="fade-up" 
-            data-aos-delay="500"
-            className="text-[48px] md:text-[56px] font-bold leading-[1.1] tracking-[-0.02em] text-[#000000] mb-[24px] max-w-[900px]"
-          >
-            Automate Question answering in job applications using AI.
+        {/* Decorative SVG Elements - Absolute Positioned */}
+        {/* Top Right Wave/Shape */}
+        <div className="absolute right-[10%] top-[5%] hidden md:block">
+          <svg width="40" height="20" viewBox="0 0 40 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+             <path d="M0 10C5 10 5 0 10 0C15 0 15 10 20 10C25 10 25 0 30 0C35 0 35 10 40 10" stroke="#4A90E2" strokeWidth="3" strokeLinecap="round" />
+          </svg>
+        </div>
+        
+        {/* Blue Circle (Left) */}
+        <div className="absolute left-[15%] top-[10%] hidden md:block h-6 w-6 rounded-full bg-[#4A90E2] opacity-80"></div>
+        
+        {/* Grid of Dots (Left) */}
+        <div className="absolute left-[5%] top-[20%] hidden lg:block opacity-60">
+          <div className="grid grid-cols-4 gap-2">
+            {[...Array(16)].map((_, i) => (
+              <div key={i} className="h-1.5 w-1.5 rounded-full bg-[#4A90E2]"></div>
+            ))}
+          </div>
+        </div>
+
+        {/* Pink Squiggle (Right Bottom) */}
+        <div className="absolute right-[12%] bottom-[10%] hidden md:block">
+           <svg width="60" height="40" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 35C15 5 25 5 30 20C35 35 45 35 55 5" stroke="#FF6B9E" strokeWidth="6" strokeLinecap="round" />
+           </svg>
+        </div>
+
+        {/* Main Content */}
+        <div className="relative z-10 mx-auto max-w-[900px]">
+          <h1 className="mb-6 text-[40px] font-extrabold leading-[1.2] tracking-tight text-black sm:text-[48px] md:text-[56px]">
+            AI Mock Interview
           </h1>
-
-          {/* Description Paragraph */}
-          <div className="flex justify-center mb-[30px]">
-            <p 
-              className="text-[18px] leading-[1.6] text-[#4a4a4a] max-w-[800px]"
-            >
-              User our ⚡ ΑΙ question answering feature to automatically generate answers to company&apos;s questions based on your resume, past answers and similar questions.
-            </p>
-          </div>
-
-          {/* Primary CTA Button */}
-          <a
-            href="https://app.loopcv.pro/signup"
-            data-aos="fade-up"
-            data-aos-delay="700"
-            className="inline-flex items-center justify-center bg-[#000000] text-white px-[24px] py-[12px] rounded-[4px] font-semibold text-[15px] transition-opacity hover:opacity-85 mb-[60px]"
-          >
-            Let&apos;s Get Started your automatic job applications!
-            <svg 
-              className="ml-2 w-4 h-4" 
-              fill="none" 
-              stroke="currentColor" 
-              viewBox="0 0 24 24" 
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-            </svg>
-          </a>
-        </div>
-
-        {/* Product Screenshot / Mockup Container */}
-        <div className="relative flex justify-center w-full">
-          {/* Background block for image overlap effect */}
-          <div className="absolute bottom-0 w-full h-[50%] bg-[#f8fafc] -z-10" />
           
-          <div className="w-full flex justify-center px-[15px]">
-            <div className="relative w-full max-w-[900px] shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-[8px] overflow-hidden bg-white">
-              <Image
-                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-loopcv-pro/assets/images/answering-2.webp"
-                alt="AI question answering dashboard interface"
-                width={1200}
-                height={675}
-                className="w-full h-auto object-cover"
-                priority
-              />
-            </div>
+          <p className="mx-auto mb-10 max-w-[800px] text-lg leading-[1.6] text-[#555555] sm:text-xl">
+            Enhance your interview preparation with the AI Mock Interview, available directly in your Loopcv dashboard. 
+            For every job match, you can instantly launch a simulated interview tailored to the role you are applying for. 
+            Answer role-specific and behavioral questions, practice as many times as you need, and receive instant 
+            feedback to refine your skills. With this feature, you build confidence, improve your responses, and 
+            increase your chances of success in real interviews.
+          </p>
+
+          <div className="flex justify-center">
+            <a
+              href="https://app.loopcv.pro/signup?lp_source=ai-mock-interview-landing-page"
+              className="inline-flex items-center justify-center rounded-[8px] bg-black px-[30px] py-[12px] text-base font-semibold text-white transition-opacity duration-200 hover:opacity-85"
+            >
+              Start today
+            </a>
           </div>
         </div>
-      </div>
 
-      {/* Secondary Info Bar (Part of the hero flow) */}
-      <div className="w-full bg-white border-t border-[#e8ebf0] py-[40px] mt-0 shadow-sm relative z-20">
-        <div className="container px-[15px]">
-          <h3 className="text-center text-[20px] font-semibold text-[#000000]">
-            Not sure how to use our AI answering automation?{' '}
-            <a href="/contact" className="underline hover:text-[#4a4a4a] transition-colors">
-              Contact our team to learn more.
-            </a>
-          </h3>
+        {/* Floating Shapes Image Fallback/Context */}
+        <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
+           <Image
+              src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-loopcv-pro/assets/images/shapes-4.svg"
+              alt="Background shapes"
+              fill
+              className="object-contain"
+            />
         </div>
       </div>
-    </section>
+    </header>
   );
-};
-
-export default HeroSection;
+}

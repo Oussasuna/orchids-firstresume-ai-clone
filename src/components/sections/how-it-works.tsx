@@ -1,77 +1,77 @@
 import React from 'react';
-import { List } from 'lucide-react';
 
 const HowItWorks = () => {
+  const steps = [
+    {
+      id: 1,
+      content: 'Log in to your Loopcv account to access your dashboard',
+    },
+    {
+      id: 2,
+      content: 'Find the job match that interests you',
+    },
+    {
+      id: 3,
+      content: 'Start your AI Mock Interview and practice for success',
+    },
+  ];
+
   return (
-    <section className="py-[80px] md:py-[100px] bg-white overflow-hidden">
-      <div className="container px-[15px] mx-auto max-w-[1140px]">
-        <div className="flex flex-wrap items-center">
-          {/* Left Column - Steps */}
-          <div className="w-full lg:w-7/12 mb-12 lg:mb-0">
-            <div className="pr-0 lg:pr-12">
-              <h5 className="text-[16px] font-semibold text-[#4a4a4a] mb-4">
-                Not sure how to mass-answer job application questions? Check below
-              </h5>
-              <h2 className="text-[36px] font-bold text-black leading-[1.2] mb-10 tracking-tight">
-                Use Artificial Intelligence to answer any question
-              </h2>
-              
-              <ol className="list-none p-0 m-0 space-y-8 mb-10">
-                <li className="flex items-start group">
-                  <div className="flex flex-col mr-[20px] shrink-0">
-                    <span className="text-[14px] font-bold text-[#b8c2cc] border-b border-[#b8c2cc] pb-[2px] mb-1">01</span>
-                  </div>
-                  <span className="text-[17px] text-[#4a4a4a] leading-[1.6]">
-                    1) Click the button that automatically fills the input with our AI generated answer
-                  </span>
-                </li>
-                <li className="flex items-start group">
-                  <div className="flex flex-col mr-[20px] shrink-0">
-                    <span className="text-[14px] font-bold text-[#b8c2cc] border-b border-[#b8c2cc] pb-[2px] mb-1">02</span>
-                  </div>
-                  <span className="text-[17px] text-[#4a4a4a] leading-[1.6]">
-                    2) In the background Loopcv will search your previous questions and answers as well as your CV/Resume
-                  </span>
-                </li>
-                <li className="flex items-start group">
-                  <div className="flex flex-col mr-[20px] shrink-0">
-                    <span className="text-[14px] font-bold text-[#b8c2cc] border-b border-[#b8c2cc] pb-[2px] mb-1">03</span>
-                  </div>
-                  <span className="text-[17px] text-[#4a4a4a] leading-[1.6]">
-                    3) With a single click you can answer the question and submit the job application
-                  </span>
-                </li>
-              </ol>
+    <section className="section section-padding bg-secondary flex flex-col items-center">
+      <div className="container">
+        {/* Section Heading */}
+        <div className="text-center mb-16">
+          <h2 className="text-[36px] font-bold leading-[1.3] text-black mb-4">
+            How It Works
+          </h2>
+          <p className="text-[18px] text-[#555555] max-w-[65ch] mx-auto leading-[1.6]">
+            Follow these simple steps to start your AI Mock Interview and get instant feedback tailored to your job matches.
+          </p>
+        </div>
 
-              <a 
-                href="https://app.loopcv.pro/signup" 
-                className="inline-flex items-center justify-center px-6 py-3 border border-black rounded-[4px] text-[15px] font-semibold text-black bg-transparent hover:bg-black/5 transition-colors duration-200"
-              >
-                Start today
-              </a>
-            </div>
-          </div>
-
-          {/* Right Column - Floating Card */}
-          <div className="w-full lg:w-5/12 flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-[420px]">
-              <div 
-                className="bg-white p-8 md:p-10 rounded-[12px] shadow-[0_10px_30px_rgba(0,0,0,0.08)] transform lg:translate-x-4"
-              >
-                <div className="mb-6">
-                  <List size={32} strokeWidth={2.5} className="text-black" />
+        {/* Process Steps Layout */}
+        <div className="relative mb-16">
+          {/* Connecting Line (Desktop) */}
+          <div className="hidden md:block absolute top-[20px] left-[15%] right-[15%] h-[1px] bg-[#e1e8ed] z-0" />
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 relative z-10">
+            {steps.map((step) => (
+              <div key={step.id} className="flex flex-col items-center text-center">
+                {/* Numbered Circle */}
+                <div className="w-[40px] height-[40px] min-h-[40px] bg-[#4a90e2] text-white rounded-full flex items-center justify-center font-bold text-[16px] mb-6 shadow-sm">
+                  {step.id}
                 </div>
-                <h3 className="text-[22px] font-bold text-black mb-4 leading-tight">
-                  Tired of answering the same questions?
-                </h3>
-                <p className="text-[16px] text-[#4a4a4a] leading-[1.7] mb-0">
-                  Use our innovative technology to automatically answer questions based on your experience and previous questions. This way you will be able to submit more job applications and get your next interview super fast!
-                </p>
+                
+                {/* Step Description */}
+                <div className="text-[15px] font-medium leading-[1.6] text-black px-4 max-w-[280px]">
+                  {step.content}
+                </div>
               </div>
-            </div>
+            ))}
           </div>
         </div>
+
+        {/* CTA Button */}
+        <div className="flex justify-center mt-4">
+          <a
+            href="https://app.loopcv.pro/signup?lp_source=ai-mock-interview-landing-page"
+            className="btn-primary inline-flex items-center justify-center bg-black text-white px-[30px] py-[12px] rounded-[8px] font-semibold text-[16px] transition-opacity duration-200 hover:opacity-85 no-underline"
+          >
+            Start today
+          </a>
+        </div>
       </div>
+
+      <style jsx>{`
+        .bg-secondary {
+          background-color: #f4f7fa;
+        }
+        .section-padding {
+          padding-top: 100px;
+          padding-bottom: 100px;
+        }
+        /* Using standard tailwind for the rest to ensure compatibility with Next.js 15 */
+      `}</style>
     </section>
   );
 };
