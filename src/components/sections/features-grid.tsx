@@ -53,10 +53,13 @@ export default function FeaturesGrid() {
     <section className="bg-white py-[80px] lg:py-[120px] px-6">
       <div className="max-w-[1200px] mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-[32px] md:text-[42px] font-extrabold leading-[1.2] tracking-[-0.02em] text-[#1a1a1a] mb-4">
-            Everything you need to land your dream job.
-          </h2>
-        </div>
+            <p className="text-[#0099ff] text-[14px] font-semibold tracking-wide uppercase mb-3">
+              Features
+            </p>
+            <h2 className="text-[32px] md:text-[42px] font-extrabold leading-[1.2] tracking-[-0.02em] text-[#1a1a1a] mb-4">
+              Everything you need to land your dream job.
+            </h2>
+          </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
           {features.map((feature, index) => (
