@@ -37,11 +37,11 @@ const Hero = () => {
               Land more interviews for free
             </a>
             <a
-              href="/academia"
-              className="text-[#666666] text-[14px] font-medium hover:text-black transition-colors underline underline-offset-4"
-            >
-              Purchasing for your university? Click here
-            </a>
+                href="/academia"
+                className="text-[#0099ff] text-[14px] font-medium hover:underline transition-colors"
+              >
+                Purchasing for your university? Click here
+              </a>
           </div>
         </div>
       </div>
