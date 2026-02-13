@@ -20,9 +20,15 @@ export default function AcademicResearchSection() {
         {/* Profile Card Container */}
         <div className="bg-[#f9f9f7] rounded-[24px] p-8 md:p-10 flex flex-col md:flex-row items-start gap-8 shadow-sm">
           {/* Profile Image Column */}
-          <div className="flex-shrink-0">
-            <div className="w-[120px] h-[120px] rounded-full overflow-hidden border-2 border-white shadow-sm bg-[#e5e5e5]" />
-          </div>
+            <div className="flex-shrink-0">
+              <div className="w-[120px] h-[120px] rounded-full overflow-hidden border-2 border-white shadow-sm bg-[#e5e5e5]">
+                <img
+                  src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/67d92b140562f386df7fd462_FR%20Graphics%20(2).avif"
+                  alt="Dr. Sabrina Su illustration"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
 
           {/* Profile Details Column */}
           <div className="flex-grow">
