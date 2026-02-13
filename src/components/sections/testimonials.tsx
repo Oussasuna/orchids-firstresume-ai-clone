@@ -23,48 +23,55 @@ const Testimonials = () => {
           </div>
         </div>
 
-        {/* Testimonials Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-16">
-          {/* Main Large Testimonial */}
-          <div className="lg:col-span-1 bg-[#f9f9f7] rounded-[12px] p-8 lg:p-10 flex flex-col justify-between">
+        {/* Testimonials Grid - CUHK large left, two stacked right */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
+          {/* Main Large Testimonial - Left */}
+          <div className="bg-[#f9f9f7] rounded-[12px] p-8 lg:p-10 flex flex-col justify-between min-h-[360px]">
             <div>
               <p className="text-[20px] lg:text-[24px] font-bold text-[#1a1a1a] leading-[1.3] mb-6">
                 &quot;We partner with FirstResume because they are the most seamless CV polishing tool in the market empowered by AI&quot;
               </p>
               <a
                 href="#"
-                className="text-[#0099ff] text-[16px] font-semibold hover:underline inline-block mb-10"
+                className="text-[#0099ff] text-[16px] font-semibold hover:underline inline-block mb-6"
               >
                 Read more
               </a>
             </div>
-            <div className="flex items-center gap-4 mt-auto">
-              <h3 className="text-[18px] font-bold text-[#1a1a1a]">CUHK MBA Programme</h3>
+            <div className="mt-auto">
+              <img
+                src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/68de3ca77db09da719256750_CUHK%20MBA%20logo.png"
+                alt="CUHK MBA Programme"
+                className="h-[40px] w-auto object-contain opacity-80"
+              />
             </div>
           </div>
 
-          {/* Second Testimonial */}
-          <div className="bg-[#f9f9f7] rounded-[12px] p-8 lg:p-10 flex flex-col justify-between">
-            <p className="text-[18px] text-[#1a1a1a] leading-[1.5] mb-8">
-              &quot;Tried chatgpt for weeks and got zero interviews... FirstResume got me 3 callbacks in the first month?? actually sounds like me and takes 2 mins. worth every $$&quot;
-            </p>
-            <div className="flex items-center gap-4">
-              <div>
-                <div className="text-[16px] font-bold text-[#1a1a1a]">Sarah</div>
-                <div className="text-[14px] text-[#666666]">Product Manager @ Google</div>
+          {/* Right Column - Two Stacked Cards */}
+          <div className="flex flex-col gap-6">
+            {/* Sarah - Google */}
+            <div className="bg-[#f9f9f7] rounded-[12px] p-8 flex flex-col justify-between flex-1">
+              <p className="text-[16px] lg:text-[18px] text-[#1a1a1a] leading-[1.5] mb-6">
+                &quot;Tried chatgpt for weeks and got zero interviews... FirstResume got me 3 callbacks in the first month?? actually sounds like me and takes 2 mins. worth every $$&quot;
+              </p>
+              <div className="flex items-center gap-4">
+                <div>
+                  <div className="text-[16px] font-bold text-[#1a1a1a]">Sarah</div>
+                  <div className="text-[14px] text-[#666666]">Product Manager @ Google</div>
+                </div>
               </div>
             </div>
-          </div>
 
-          {/* Third Testimonial */}
-          <div className="bg-[#f9f9f7] rounded-[12px] p-8 lg:p-10 flex flex-col justify-between">
-            <p className="text-[18px] text-[#1a1a1a] leading-[1.5] mb-8">
-              &quot;Been using FirstResume for the past month and wow... applied to 40 jobs already and got 4 interviews! Usually I&apos;d spend forever tweaking each resume but this does it so much better than I could.&quot;
-            </p>
-            <div className="flex items-center gap-4">
-              <div>
-                <div className="text-[16px] font-bold text-[#1a1a1a]">Michael</div>
-                <div className="text-[14px] text-[#666666]">Business Analyst @ PwC</div>
+            {/* Michael - PwC */}
+            <div className="bg-[#f9f9f7] rounded-[12px] p-8 flex flex-col justify-between flex-1">
+              <p className="text-[16px] lg:text-[18px] text-[#1a1a1a] leading-[1.5] mb-6">
+                &quot;Been using FirstResume for the past month and wow... applied to 40 jobs already and got 4 interviews! Usually I&apos;d spend forever tweaking each resume but this does it so much better than I could.&quot;
+              </p>
+              <div className="flex items-center gap-4">
+                <div>
+                  <div className="text-[16px] font-bold text-[#1a1a1a]">Michael</div>
+                  <div className="text-[14px] text-[#666666]">Business Analyst @ PwC</div>
+                </div>
               </div>
             </div>
           </div>
