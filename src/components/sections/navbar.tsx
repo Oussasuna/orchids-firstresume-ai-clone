@@ -18,14 +18,28 @@ const Navbar = () => {
 
   const navItems = [
     { name: "For Universities", href: "/academia" },
-    {
-      name: "Features",
-      href: "#",
-      dropdown: [
-        { name: "AI Resume Builder", href: "/features/auto-apply" },
-        { name: "AI Cover Letter Generator", href: "/features/one-click-apply" },
-      ],
-    },
+      {
+        name: "Features",
+        href: "#",
+        dropdown: [
+          { name: "Auto Apply", href: "/features/auto-apply" },
+          { name: "One Click Apply", href: "/features/one-click-apply" },
+          { name: "Job Application Tracker", href: "/features/job-application-tracker" },
+          { name: "Dynamic Emails", href: "/features/dynamic-emails" },
+          { name: "CV Improvements", href: "/features/cv-improvements" },
+          { name: "Exclude Companies", href: "/features/exclude-companies" },
+          { name: "Job Posting Aggregator", href: "/features/job-aggregator" },
+          { name: "Job Matching", href: "/features/job-matching" },
+          { name: "Job Filtering", href: "/features/job-filtering" },
+          { name: "Email Finder", href: "/features/email-finder" },
+          { name: "LinkedIn Apply Extension", href: "/features/linkedin-auto-apply" },
+          { name: "AI Question Answering", href: "/features/ai-question-answering" },
+          { name: "AI CV Checker", href: "/features/ai-cv-checker" },
+          { name: "AI CV Builder", href: "/features/ai-cv-builder" },
+          { name: "AI Cover Letter Generator", href: "/features/ai-cover-letter-generator" },
+          { name: "AI Mock Interview", href: "/features/ai-mock-interview" },
+        ],
+      },
     {
       name: "Resources",
       href: "#",
