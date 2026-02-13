@@ -1,5 +1,4 @@
 import React from 'react';
-import Image from 'next/image';
 
 const AiAgentFeatures = () => {
   return (
@@ -30,25 +29,16 @@ const AiAgentFeatures = () => {
                   Prepares everything you possibly need with your job application in a one-click streamline experience.
                 </p>
 
-                {/* Feature Tags */}
+                {/* Colored Feature Tags */}
                 <div className="flex flex-wrap gap-2 mb-10">
-                  <span className="bg-white px-4 py-2 rounded-full text-[13px] font-semibold text-[#1A1A1A] border border-[#E5E5E5]">AI Resume Builder</span>
-                  <span className="bg-white px-4 py-2 rounded-full text-[13px] font-semibold text-[#1A1A1A] border border-[#E5E5E5]">Cover Letter Generator</span>
-                  <span className="bg-white px-4 py-2 rounded-full text-[13px] font-semibold text-[#1A1A1A] border border-[#E5E5E5]">Interview Preparation</span>
-                  <span className="bg-white px-4 py-2 rounded-full text-[13px] font-semibold text-[#1A1A1A] border border-[#E5E5E5]">Compatibility Analysis</span>
-                  <span className="bg-white px-4 py-2 rounded-full text-[13px] font-semibold text-[#1A1A1A] border border-[#E5E5E5]">AI Job Application Tracker</span>
-                  <span className="bg-white px-4 py-2 rounded-full text-[13px] font-semibold text-[#1A1A1A] border border-[#E5E5E5]">and more ...</span>
+                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#E8F4FD] text-[#0099FF] border border-[#B8DFFB]">AI Resume Builder</span>
+                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#FDE8E8] text-[#DC2626] border border-[#FBBBB8]">Cover Letter Generator</span>
+                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#F3F4F6] text-[#6B7280] border border-[#D1D5DB]">Interview Preparation</span>
+                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#FEF9E7] text-[#B45309] border border-[#FDE68A]">Compatibility Analysis</span>
+                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#E8F4FD] text-[#0099FF] border border-[#B8DFFB]">AI Job Application Tracker</span>
+                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#F3F4F6] text-[#6B7280] border border-[#D1D5DB]">and more ...</span>
                 </div>
               </div>
-            </div>
-
-            <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-              <a
-                href="https://app.firstresume.ai"
-                className="bg-black text-white text-[16px] font-semibold px-8 py-4 rounded-full hover:opacity-90 transition-all w-full md:w-auto text-center z-10"
-              >
-                Experience the magic
-              </a>
             </div>
           </div>
 
@@ -70,6 +60,21 @@ const AiAgentFeatures = () => {
               </p>
             </div>
           </div>
+        </div>
+
+        {/* Bottom CTA with illustration */}
+        <div className="flex flex-col items-center">
+          <img
+            src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/67d92b140562f386df7fd462_FR%20Graphics%20(2).avif"
+            alt="Person at desk illustration"
+            className="w-[200px] h-auto mb-8"
+          />
+          <a
+            href="https://app.firstresume.ai"
+            className="bg-black text-white text-[16px] font-semibold px-8 py-4 rounded-full hover:opacity-90 transition-all"
+          >
+            Experience the magic
+          </a>
         </div>
       </div>
     </section>
