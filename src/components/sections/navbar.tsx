@@ -43,16 +43,14 @@ const Navbar = () => {
     {
       name: "Resources",
       href: "#",
+      isResources: true,
       dropdown: [
         { name: "About", href: "/about" },
         { name: "Blog", href: "/blog" },
-        { name: "Ultimate Job Hunt Guide (Free download)", href: "#" },
-        { name: "Career Glossary", href: "/glossary" },
-        { name: "Interview Question Bank", href: "/question-bank" },
-        { name: "Contact Us", href: "/contact-us" },
+        { name: "Contact Us", href: "/contact" },
         { name: "Discounts", href: "/discounts" },
-        { name: "FirstResume Ambassador Program (Coming soon)", href: "#" },
       ],
+      bottomItem: { name: "FirstResume Ambassador Program (Coming soon)", href: "/ambassador" },
     },
     { name: "Pricing", href: "/pricing" },
     {
