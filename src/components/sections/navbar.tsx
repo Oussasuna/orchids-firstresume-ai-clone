@@ -207,18 +207,26 @@ const Navbar = () => {
                   {item.name}
                 </div>
                 {item.dropdown && !item.isSocial && (
-                  <div className="pl-4 flex flex-col space-y-2 mt-2">
-                    {item.dropdown.map((sub, sIdx) => (
-                      <a
-                        key={sIdx}
-                        href={sub.href}
-                        className="text-[14px] text-gray-600 py-1"
-                      >
-                        {sub.name}
-                      </a>
-                    ))}
-                  </div>
-                )}
+                    <div className="pl-4 flex flex-col space-y-2 mt-2">
+                      {item.dropdown.map((sub, sIdx) => (
+                        <a
+                          key={sIdx}
+                          href={sub.href}
+                          className="text-[14px] text-gray-600 py-1"
+                        >
+                          {sub.name}
+                        </a>
+                      ))}
+                      {item.bottomItem && (
+                        <a
+                          href={item.bottomItem.href}
+                          className="text-[14px] text-gray-600 py-1"
+                        >
+                          {item.bottomItem.name}
+                        </a>
+                      )}
+                    </div>
+                  )}
                 {item.isSocial && item.dropdown && (
                   <div className="flex space-x-4 mt-2 py-2">
                     {item.dropdown.map((sub, sIdx) => (
