@@ -1,11 +1,5 @@
 import React from 'react';
-import Image from 'next/image';
-/**
- * AcademicResearchSection Component
- * 
- * Clones the "Backed by research. Built for youth" section with
- * pixel-perfect accuracy based on the provided design guidelines.
- */
+
 export default function AcademicResearchSection() {
   return (
     <section className="py-[80px] md:py-[100px] bg-white">
@@ -27,16 +21,7 @@ export default function AcademicResearchSection() {
         <div className="bg-[#f9f9f7] rounded-[24px] p-8 md:p-10 flex flex-col md:flex-row items-start gap-8 shadow-sm">
           {/* Profile Image Column */}
           <div className="flex-shrink-0">
-            <div className="relative w-[120px] h-[120px] rounded-full overflow-hidden border-2 border-white shadow-sm bg-white">
-              {/* Using a profile placeholder from the context - as requested to prioritize assets if available */}
-                <Image
-                  src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/6718cca0376447dc5a6284a9_FirstResume_pricing_graph-22.avif" 
-                  alt="Dr. Sabrina Su"
-                fill
-                className="object-cover"
-                sizes="120px"
-              />
-            </div>
+            <div className="w-[120px] h-[120px] rounded-full overflow-hidden border-2 border-white shadow-sm bg-[#e5e5e5]" />
           </div>
 
           {/* Profile Details Column */}
@@ -46,18 +31,18 @@ export default function AcademicResearchSection() {
                 Dr. Sabrina Su
               </h3>
               <a href="#" className="text-[#666666] hover:text-[#0099FF] transition-colors">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
                   <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
                 </svg>
               </a>
             </div>
-            
+
             <p className="text-[16px] font-medium text-[#666666] mb-6">
               The Education University of Hong Kong
             </p>
 
-            <div className="text-[16px] leading-[1.6] text-[#1A1A1A] space-y-4">
+            <div className="text-[16px] leading-[1.6] text-[#1A1A1A]">
               <p>
                 Dr. Sabrina Su holds a PhD in social work and applied psychology, with expertise in career research and practice, generative AI and youth research, and workplace well-being. She currently is an assistant professor in the Department of Social Sciences and Policy Studies in The Education University of Hong Kong.
               </p>
