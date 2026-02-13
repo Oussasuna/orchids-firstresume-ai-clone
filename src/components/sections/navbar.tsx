@@ -112,33 +112,58 @@ const Navbar = () => {
 
                   {/* Dropdown Menu */}
                   <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                    <div className={`bg-white rounded-2xl shadow-xl border border-gray-100 p-2 ${item.isSocial ? 'min-w-[180px]' : item.dropdown.length > 6 ? 'min-w-[480px]' : 'min-w-[240px]'}`}>
-                      {item.isSocial ? (
-                        <div className="flex justify-around items-center p-2">
-                          {item.dropdown.map((sub, sIdx) => (
-                            <a
-                              key={sIdx}
-                              href={sub.href}
-                              className="p-2 hover:scale-110 transition-transform"
-                            >
-                              <img src={sub.icon} alt={sub.name} className="w-8 h-8 rounded-lg" />
-                            </a>
-                          ))}
-                        </div>
-                      ) : (
-                        <div className={item.dropdown.length > 6 ? 'grid grid-cols-2 gap-0' : ''}>
-                          {item.dropdown.map((sub, sIdx) => (
-                            <a
-                              key={sIdx}
-                              href={sub.href}
-                              className="block px-4 py-3 text-[14px] text-gray-700 hover:bg-gray-50 hover:text-black rounded-xl transition-colors whitespace-nowrap"
-                            >
-                              {sub.name}
-                            </a>
-                          ))}
-                        </div>
-                      )}
-                    </div>
+                    <div className={`bg-white rounded-2xl shadow-xl border border-gray-100 p-2 ${item.isSocial ? 'min-w-[180px]' : item.isResources ? 'min-w-[320px]' : item.dropdown.length > 6 ? 'min-w-[480px]' : 'min-w-[240px]'}`}>
+                        {item.isSocial ? (
+                          <div className="flex justify-around items-center p-2">
+                            {item.dropdown.map((sub, sIdx) => (
+                              <a
+                                key={sIdx}
+                                href={sub.href}
+                                className="p-2 hover:scale-110 transition-transform"
+                              >
+                                <img src={sub.icon} alt={sub.name} className="w-8 h-8 rounded-lg" />
+                              </a>
+                            ))}
+                          </div>
+                        ) : item.isResources ? (
+                          <div>
+                            <div className="grid grid-cols-2 gap-0">
+                              {item.dropdown.map((sub, sIdx) => (
+                                <a
+                                  key={sIdx}
+                                  href={sub.href}
+                                  className="block px-4 py-3 text-[14px] text-gray-700 hover:bg-gray-50 hover:text-black rounded-xl transition-colors whitespace-nowrap"
+                                >
+                                  {sub.name}
+                                </a>
+                              ))}
+                            </div>
+                            {item.bottomItem && (
+                              <>
+                                <div className="border-t border-gray-100 mx-2" />
+                                <a
+                                  href={item.bottomItem.href}
+                                  className="block px-4 py-3 text-[14px] text-gray-700 hover:bg-gray-50 hover:text-black rounded-xl transition-colors whitespace-nowrap"
+                                >
+                                  {item.bottomItem.name}
+                                </a>
+                              </>
+                            )}
+                          </div>
+                        ) : (
+                          <div className={item.dropdown.length > 6 ? 'grid grid-cols-2 gap-0' : ''}>
+                            {item.dropdown.map((sub, sIdx) => (
+                              <a
+                                key={sIdx}
+                                href={sub.href}
+                                className="block px-4 py-3 text-[14px] text-gray-700 hover:bg-gray-50 hover:text-black rounded-xl transition-colors whitespace-nowrap"
+                              >
+                                {sub.name}
+                              </a>
+                            ))}
+                          </div>
+                        )}
+                      </div>
                   </div>
                 </div>
               ) : (
