@@ -17,27 +17,13 @@ const Navbar = () => {
   }, []);
 
   const navItems = [
-    { name: "For Universities", href: "/academia", active: true },
+    { name: "For Universities", href: "/academia" },
     {
       name: "Features",
       href: "#",
       dropdown: [
-        { name: "Auto Apply", href: "/features/auto-apply" },
-        { name: "One-Click Apply", href: "/features/one-click-apply" },
-        { name: "Job Application Tracker", href: "/features/job-application-tracker" },
-        { name: "Dynamic Emails", href: "/features/dynamic-emails" },
-        { name: "CV Improvements", href: "/features/cv-improvements" },
-        { name: "Exclude Companies", href: "/features/exclude-companies" },
-        { name: "Job Aggregator", href: "/features/job-aggregator" },
-        { name: "Job Matching", href: "/features/job-matching" },
-        { name: "Job Filtering", href: "/features/job-filtering" },
-        { name: "Email Finder", href: "/features/email-finder" },
-        { name: "LinkedIn Auto Apply", href: "/features/linkedin-auto-apply" },
-        { name: "AI Question Answering", href: "/features/ai-question-answering" },
-        { name: "AI CV Checker", href: "/features/ai-cv-checker" },
-        { name: "AI CV Builder", href: "/features/ai-cv-builder" },
-        { name: "AI Cover Letter Generator", href: "/features/ai-cover-letter-generator" },
-        { name: "AI Mock Interview", href: "/features/ai-mock-interview" },
+        { name: "AI Resume Builder", href: "/features/auto-apply" },
+        { name: "AI Cover Letter Generator", href: "/features/one-click-apply" },
       ],
     },
     {
@@ -93,7 +79,7 @@ const Navbar = () => {
         {/* Logo */}
         <a href="/" className="flex-shrink-0 relative w-[172px] h-[43px]">
           <Image
-            src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/68b9090815615209acfcecb0_Firstresume_20Logo_20with-1.png"
+            src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/68b9090815615209acfcecb0_Firstresume%20Logo%20with%20name_border.png"
             alt="FirstResume logo"
             fill
             className="object-contain rounded-xl"
@@ -111,11 +97,11 @@ const Navbar = () => {
                     {item.name}
                   </span>
                   <ChevronDown className="w-4 h-4 text-[#050505] transition-transform duration-200 group-hover:rotate-180" />
-                  
+
                   {/* Dropdown Menu */}
-                    <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                      <div className={`bg-white rounded-2xl shadow-xl border border-gray-100 p-2 ${item.isSocial ? 'min-w-[180px]' : item.dropdown.length > 6 ? 'min-w-[480px]' : 'min-w-[240px]'}`}>
-                        {item.isSocial ? (
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                    <div className={`bg-white rounded-2xl shadow-xl border border-gray-100 p-2 ${item.isSocial ? 'min-w-[180px]' : item.dropdown.length > 6 ? 'min-w-[480px]' : 'min-w-[240px]'}`}>
+                      {item.isSocial ? (
                         <div className="flex justify-around items-center p-2">
                           {item.dropdown.map((sub, sIdx) => (
                             <a
@@ -146,9 +132,7 @@ const Navbar = () => {
               ) : (
                 <a
                   href={item.href}
-                  className={`px-3 py-1.5 text-[14px] font-medium transition-colors rounded-md hover:bg-black/5 ${
-                    item.active ? "text-[#050505]" : "text-[#333333]"
-                  }`}
+                  className="px-3 py-1.5 text-[14px] font-medium transition-colors rounded-md hover:bg-black/5 text-[#333333]"
                 >
                   {item.name}
                 </a>
@@ -199,13 +183,13 @@ const Navbar = () => {
                   </div>
                 )}
                 {item.isSocial && item.dropdown && (
-                   <div className="flex space-x-4 mt-2 py-2">
-                      {item.dropdown.map((sub, sIdx) => (
-                        <a key={sIdx} href={sub.href}>
-                          <img src={sub.icon} alt={sub.name} className="w-8 h-8 rounded-lg" />
-                        </a>
-                      ))}
-                   </div>
+                  <div className="flex space-x-4 mt-2 py-2">
+                    {item.dropdown.map((sub, sIdx) => (
+                      <a key={sIdx} href={sub.href}>
+                        <img src={sub.icon} alt={sub.name} className="w-8 h-8 rounded-lg" />
+                      </a>
+                    ))}
+                  </div>
                 )}
               </div>
             ))}
