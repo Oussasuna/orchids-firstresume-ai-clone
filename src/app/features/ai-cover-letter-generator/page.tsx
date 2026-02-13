@@ -1,35 +1,31 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 
 const coverLetterFaqItems = [
   {
-    question: "What makes FirstResume's cover letter generator different from others?",
-    answer: "FirstResume's cover letter generator uses advanced AI that cross-references your resume content with the specific job description to create truly personalized cover letters. Unlike generic templates, every letter is unique and tailored to highlight your most relevant qualifications for each position.",
+    question: "Is it cheating? Will my employer know?",
+    answer: `No, using FirstResume is not cheating at all. It's a tool to help you present your true skills and experiences in the best possible light. Here's why:
+
+1. We don't add false information: All content on your resume remains factual and based on the information you provide. We simply help you articulate your experiences more effectively.
+
+2. It's about presentation, not fabrication: Our AI helps you highlight your relevant skills and achievements for each specific job application, much like a professional resume writer would do.
+
+3. Tailored, not altered: We tailor your existing information to each job application, emphasizing the most relevant aspects of your background.
+
+4. Industry-standard practice: Using tools or services to improve your resume is a common and accepted practice, similar to hiring a professional resume writer or career coach.
+
+5. Employer perspective: Employers expect well-crafted, tailored resumes. They're interested in finding the best match for their position, and a well-presented resume helps them do that.
+
+6. Cost-effective personalization: Unlike one-off professional editing services, we provide ongoing, job-specific tailoring at a fraction of the cost.
+
+Remember, FirstResume is about empowering you to showcase your true potential effectively. It's a modern solution to the age-old challenge of presenting yourself confidently in a competitive job market.`,
   },
   {
-    question: "How does the AI personalize my cover letter?",
-    answer: "Our AI analyzes your resume skills, experiences, and achievements, then matches them against the job requirements. It identifies the most relevant talking points, adapts the tone and language to match the industry, and crafts a compelling narrative that connects your background to the role.",
-  },
-  {
-    question: "Can I edit the generated cover letter?",
-    answer: "Absolutely! You have full control to review and edit all generated content. Our AI provides a strong, professionally written starting point, but you can customize every detail to ensure it perfectly represents your voice and experience.",
-  },
-  {
-    question: "Does it work for different industries?",
-    answer: "Yes, our AI is trained across all major industries and adapts its tone, terminology, and structure accordingly. Whether you're applying in tech, finance, healthcare, marketing, or any other field, the cover letter will be appropriately tailored.",
-  },
-  {
-    question: "Is my data secure?",
-    answer: "Yes, we use bank-level encryption to protect your personal information and do not share it with third parties. Your data is stored securely and you can delete your account and all associated data at any time.",
-  },
-  {
-    question: "How long does it take to generate a cover letter?",
-    answer: "Just seconds! Once you have your resume uploaded and select a job, our AI generates a complete, personalized cover letter in under 30 seconds. You can then review and make any edits you'd like.",
-  },
-  {
-    question: "Do I need a resume first?",
-    answer: "Yes, FirstResume generates your cover letter based on your resume content to ensure consistency between your documents. If you don't have a resume yet, you can use our AI Resume Builder to create one first — then generate a matching cover letter with one click.",
+    question: "Can I save different versions of my resume for future use?",
+    answer:
+      "Yes, FirstResumeAI allows you to save multiple versions of your tailored resumes. This feature enables you to quickly access and update previously created resumes for similar job applications in the future.",
   },
 ];
 
@@ -37,49 +33,65 @@ const features = [
   {
     title: "AI-Powered Resume Optimization",
     description: "Create tailored, ATS-friendly resumes in seconds",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/6707642926c2f09fcad827ca_8.svg",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/6707642933bad5f9eb835c84_10-5.svg",
   },
   {
     title: "Automatic Cover Letter Generation",
     description: "Craft compelling cover letters with ease",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/67076429ed07576cd6db828e_9.svg",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/670764292aeefc910afc69c9_11-6.svg",
   },
   {
     title: "Tailored Outreach Emails",
     description: "Generate personalized emails for various situations",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/6707642933bad5f9eb835c84_10.svg",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/670764291b65c9ab3a7a240f_12-7.svg",
   },
   {
     title: "Comprehensive Interview Preparation",
     description: "Get custom questions, tips, and sample answers",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/670764292aeefc910afc69c9_11.svg",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/670764299d45c69ea2c675b9_13-8.svg",
   },
   {
     title: "Job-Specific Concept Explanations",
     description: "Understand key terms and requirements quickly",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/670764291b65c9ab3a7a240f_12.svg",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/67076429723ab354cdcd8dad_15-9.svg",
   },
   {
     title: "Smart Application Tracking",
     description: "Organize your job search effortlessly",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/670764299d45c69ea2c675b9_13.svg",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/67076429e56d6e06e99a9043_16-10.svg",
   },
   {
     title: "Job Information Extraction",
     description: "View job details at a glance for easy decision-making",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/670764296b94f04ca50c2f67_14.svg",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/670764296b94f04ca50c2f67_14-2.svg",
   },
   {
     title: "Profile-Job Match Analysis",
-    description: "Identify your strengths, weaknesses, and areas for improvement",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/67076429723ab354cdcd8dad_15.svg",
+    description:
+      "Identify your strengths, weaknesses, and areas for improvement",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/67076429ed07576cd6db828e_9-3.svg",
   },
   {
     title: "ATS Optimized Documents",
     description: "Ensure your resume passes Applicant Tracking Systems",
-    icon: "https://cdn.prod.website-files.com/67065b18171e78a558433e90/67076429e56d6e06e99a9043_16.svg",
+    icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/6707642926c2f09fcad827ca_8-4.svg",
   },
 ];
+
+const StarIcon = () => (
+  <svg
+    width="18"
+    height="18"
+    viewBox="0 0 18 18"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M9 0L11.0206 6.9794L18 9L11.0206 11.0206L9 18L6.9794 11.0206L0 9L6.9794 6.9794L9 0Z"
+      fill="#141414"
+    />
+  </svg>
+);
 
 export default function AiCoverLetterGeneratorPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -87,362 +99,498 @@ export default function AiCoverLetterGeneratorPage() {
   return (
     <>
       {/* ===== HERO SECTION ===== */}
-      <section className="relative bg-gradient-to-br from-[#1a0533] via-[#2d1b69] to-[#1a0533] py-[80px] md:py-[120px] overflow-hidden">
-        {/* Subtle gradient orbs */}
-        <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-[#6c3baa] rounded-full opacity-20 blur-[150px] pointer-events-none" />
-        <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#4f46e5] rounded-full opacity-15 blur-[120px] pointer-events-none" />
+      <section className="relative bg-white pt-[60px] pb-[40px] md:pt-[80px] md:pb-[60px]">
+        <div className="max-w-[1200px] mx-auto px-6 flex flex-col items-center text-center">
+          {/* Leading Heading */}
+          <span className="text-[14px] font-bold text-[#0096ff] mb-4 tracking-normal">
+            #1 AI Cover Letter Generator for GenZ
+          </span>
 
-        <div className="container mx-auto max-w-[1200px] px-6 relative z-10">
-          <div className="flex flex-col items-center text-center">
-            {/* Badge */}
-            <span className="inline-block bg-[#0099ff]/15 text-[#5ebbff] text-[13px] font-semibold px-5 py-2 rounded-full mb-8 border border-[#0099ff]/20">
-              #1 Cover Letter Generator for GenZ
-            </span>
+          {/* Hero Title */}
+          <h1 className="text-[32px] md:text-[48px] lg:text-[56px] font-bold text-[#1a1b1f] leading-[1.1] tracking-[-0.02em] max-w-[900px] mb-6">
+            Create personalized cover letter to connect with hiring managers in
+            seconds.
+          </h1>
 
-            {/* H1 */}
-            <h1 className="text-[36px] md:text-[52px] lg:text-[60px] font-extrabold text-white leading-[1.1] tracking-[-0.02em] mb-6 max-w-[900px]">
-              Create personalized cover letter to connect with hiring managers in seconds.
-            </h1>
+          {/* Hero Description */}
+          <p className="text-[18px] text-[#666666] leading-[1.6] max-w-[720px] mb-8 font-normal">
+            The smartest AI cover letter generator that understands both you and
+            the job. FirstResume saves you 45 minutes per cover letter while
+            maintaining your voice.
+          </p>
 
-            {/* Subtitle */}
-            <p className="text-[16px] md:text-[18px] text-white/70 leading-[1.6] mb-10 max-w-[680px]">
-              FirstResume generates cover letters that match your skills and tone. No more generic templates — get a letter that stands out, every time.
-            </p>
+          {/* CTA Button */}
+          <div className="mb-12">
+            <a
+              href="https://app.firstresume.ai"
+              className="inline-flex items-center justify-center bg-[#141414] text-white px-8 py-4 rounded-[12px] text-[16px] font-semibold transition-all duration-300 hover:opacity-90 active:scale-95 shadow-md"
+            >
+              Create your cover letter now
+            </a>
+          </div>
 
-            {/* Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 mb-16">
-              <a
-                href="https://app.firstresume.ai"
-                className="bg-black text-white px-8 py-4 rounded-full text-[16px] font-bold hover:scale-105 transition-transform duration-200"
-              >
-                Get Started Free
-              </a>
-              <a
-                href="#how-it-works"
-                className="border-2 border-white/40 text-white px-8 py-4 rounded-full text-[16px] font-bold hover:bg-white/10 transition-all duration-200"
-              >
-                See how it works
-              </a>
-            </div>
-
-            {/* Hero Screenshot */}
-            <div className="w-full max-w-[800px] rounded-[16px] overflow-hidden shadow-2xl border border-white/10">
-              <img
-                src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6744de2b0694687834a89764_screely-1732566504498.png"
-                alt="FirstResume Cover Letter Generator"
-                className="w-full h-auto"
+          {/* Demo Graphic */}
+          <div className="w-full max-w-[1040px]">
+            <div className="rounded-[12px] overflow-hidden border border-[#e5e7eb] shadow-[0_4px_20px_rgba(0,0,0,0.04)]">
+              <Image
+                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/692d73a6faed3c5121cd2ce5_Demo_20graphics_20_wide__-5.jpg"
+                alt="FirstResume AI Cover Letter Generator Demo"
+                width={1200}
+                height={600}
+                className="w-full h-auto object-cover"
+                priority
               />
             </div>
           </div>
         </div>
-      </section>
 
-      {/* ===== HOW IT WORKS ===== */}
-      <section id="how-it-works" className="bg-white py-[80px] md:py-[120px]">
-        <div className="container mx-auto max-w-[1200px] px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-[32px] md:text-[42px] font-extrabold text-[#1a1a1a] leading-[1.2] tracking-[-0.02em]">
-              First prepare a resume ... Click, and BAM!{" "}
-              <br className="hidden md:block" />
-              There is your cover letter.
-            </h2>
-          </div>
-
-          {/* 3 Steps */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-16">
-            {/* Step 1 */}
-            <div className="flex flex-col items-center text-center">
-              <div className="w-[64px] h-[64px] bg-[#f8f7f5] rounded-[16px] flex items-center justify-center mb-6">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                  <polyline points="14 2 14 8 20 8" />
-                  <line x1="16" y1="13" x2="8" y2="13" />
-                  <line x1="16" y1="17" x2="8" y2="17" />
-                  <polyline points="10 9 9 9 8 9" />
-                </svg>
-              </div>
-              <h3 className="text-[20px] font-bold text-[#1a1a1a] mb-3">Create a resume</h3>
-              <p className="text-[#666666] text-[15px] leading-[1.6]">
-                Upload your existing resume or build one from scratch using our AI Resume Builder.
-              </p>
-            </div>
-
-            {/* Step 2 */}
-            <div className="flex flex-col items-center text-center">
-              <div className="w-[64px] h-[64px] bg-[#f8f7f5] rounded-[16px] flex items-center justify-center mb-6">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5" />
-                </svg>
-              </div>
-              <h3 className="text-[20px] font-bold text-[#1a1a1a] mb-3">Click generate</h3>
-              <p className="text-[#666666] text-[15px] leading-[1.6]">
-                Select the job you&apos;re applying to and click generate. Our AI does the rest.
-              </p>
-            </div>
-
-            {/* Step 3 */}
-            <div className="flex flex-col items-center text-center">
-              <div className="w-[64px] h-[64px] bg-[#f8f7f5] rounded-[16px] flex items-center justify-center mb-6">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                  <polyline points="22,6 12,13 2,6" />
-                </svg>
-              </div>
-              <h3 className="text-[20px] font-bold text-[#1a1a1a] mb-3">Get your cover letter</h3>
-              <p className="text-[#666666] text-[15px] leading-[1.6]">
-                Review your personalized cover letter, make edits if needed, and download.
-              </p>
-            </div>
-          </div>
-
-          {/* CTA */}
-          <div className="flex justify-center">
-            <a
-              href="https://app.firstresume.ai"
-              className="bg-[#1a1a1a] text-white px-8 py-4 rounded-full text-[16px] font-bold hover:scale-105 transition-transform duration-200"
-            >
-              Create Your Cover Letter
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* ===== AI ALIGNMENT SECTION (dark bg) ===== */}
-      <section className="bg-[#111111] py-[80px] md:py-[120px]">
-        <div className="container mx-auto max-w-[1200px] px-6">
-          <div className="text-center mb-12">
-            <p className="text-[#0099ff] text-[13px] font-semibold tracking-wide uppercase mb-4">
-              Smart AI Technology
-            </p>
-            <h2 className="text-[32px] md:text-[42px] font-extrabold text-white leading-[1.2] tracking-[-0.02em] mb-6 max-w-[800px] mx-auto">
-              Our AI ensures alignment between your resume and cover letter.
-            </h2>
-            <p className="text-white/60 text-[16px] md:text-[18px] leading-[1.6] max-w-[700px] mx-auto">
-              Every detail matters. FirstResume AI cross-references your resume skills, experiences, and job requirements to produce a cover letter that perfectly complements your application — no contradictions, no gaps.
-            </p>
-          </div>
-
-          {/* Screenshot */}
-          <div className="max-w-[900px] mx-auto rounded-[16px] overflow-hidden shadow-2xl border border-white/10">
+        {/* Trusted logos */}
+        <div className="mt-16 max-w-[1200px] mx-auto px-6">
+          <p className="text-[14px] font-bold text-[#666666] uppercase tracking-[0.1em] mb-8 text-center opacity-60">
+            Trusted around the world
+          </p>
+          <div className="flex flex-wrap justify-center items-center gap-x-10 gap-y-6 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
             <img
-              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6744de2b0694687834a89764_screely-1732566504498.png"
-              alt="Cover letter editor with resume alignment"
-              className="w-full h-auto"
+              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6712068c6a308945356266ed_14.avif"
+              alt="Partner"
+              className="h-[32px] w-auto"
+            />
+            <img
+              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6712068cd5ad4023c3c216e0_8.avif"
+              alt="Partner"
+              className="h-[32px] w-auto"
+            />
+            <img
+              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6712068cec734bf960d01b47_1.avif"
+              alt="Partner"
+              className="h-[32px] w-auto"
+            />
+            <img
+              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/68de3ca7461dc1e8e2e329b2_HKUBS_Standard_Coloured_Shield_Blue_Text_Logo.webp"
+              alt="HKUBS"
+              className="h-[40px] w-auto"
+            />
+            <img
+              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/68de3ca77db09da719256750_CUHK%20MBA%20logo.png"
+              alt="CUHK MBA"
+              className="h-[40px] w-auto"
+            />
+            <img
+              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/67eba18e4a1c0318c7382bc4_CityU_logo.svg.avif"
+              alt="CityU"
+              className="h-[36px] w-auto"
+            />
+            <img
+              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/67eba18ea4e9cb4e445dec2e_polyu-logo.avif"
+              alt="PolyU"
+              className="h-[36px] w-auto"
             />
           </div>
         </div>
       </section>
 
-      {/* ===== FEATURE BLOCK 1: text LEFT, illustration RIGHT ===== */}
-      <section className="bg-white py-[80px] md:py-[100px]">
-        <div className="container mx-auto max-w-[1200px] px-6">
-          {/* Bullet points row */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20">
-            <div>
-              <ul className="space-y-5 mb-8">
-                <li className="flex items-start gap-4">
-                  <div className="w-6 h-6 rounded-full bg-[#f0f0f0] flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      <path d="M2 6L5 9L10 3" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </div>
-                  <span className="text-[16px] text-[#444]">AI analyzes your resume content</span>
-                </li>
-                <li className="flex items-start gap-4">
-                  <div className="w-6 h-6 rounded-full bg-[#f0f0f0] flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      <path d="M2 6L5 9L10 3" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </div>
-                  <span className="text-[16px] text-[#444]">Matches tone and language to the job</span>
-                </li>
-                <li className="flex items-start gap-4">
-                  <div className="w-6 h-6 rounded-full bg-[#f0f0f0] flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      <path d="M2 6L5 9L10 3" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </div>
-                  <span className="text-[16px] text-[#444]">Highlights your most relevant achievements</span>
-                </li>
-              </ul>
-            </div>
-            <div className="flex justify-center">
-              <img
-                src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/67d92b140562f386df7fd462_FR%20Graphics%20(2).avif"
-                alt="AI analysis illustration"
-                className="w-[280px] h-auto"
+      {/* ===== HOW IT WORKS ===== */}
+      <section className="bg-white py-[100px]">
+        <div className="max-w-[1200px] mx-auto px-6 flex flex-col items-center">
+          <span className="text-[14px] font-bold text-[#0096ff] mb-4 uppercase tracking-[0.02em]">
+            How it works?
+          </span>
+
+          <h2 className="text-[36px] md:text-[42px] font-semibold text-[#1a1b1f] leading-[1.2] text-center max-w-[800px] mb-[60px]">
+            First prepare a resume ... Click, and BAM! There is your cover
+            letter.
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-[32px] w-full mb-[48px]">
+            {[
+              {
+                icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/670764296b94f04ca50c2f67_14-2.svg",
+                title: "Step 1:\nFind a job post",
+                desc: "Start searching for jobs anywhere you want and paste the job description in the box in FirstResume.",
+              },
+              {
+                icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/67076429ed07576cd6db828e_9-3.svg",
+                title: "Step 2:\nPrepare the resume",
+                desc: "Use FirstResume to prepare a tailored resume for the job in one click.",
+              },
+              {
+                icon: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/svgs/6707642926c2f09fcad827ca_8-4.svg",
+                title: "Step 3:\nClick ... there you go",
+                desc: "One click, and your cover letter that goes with your resume is ready. Feel free to manually edit it if needed.",
+              },
+            ].map((step, i) => (
+              <div
+                key={i}
+                className="flex flex-col items-center text-center p-4"
+              >
+                <div className="mb-6 min-h-[48px] flex items-center justify-center">
+                  <Image
+                    src={step.icon}
+                    alt={step.title}
+                    width={34}
+                    height={34}
+                    className="object-contain"
+                  />
+                </div>
+                <h3 className="text-[20px] font-bold text-[#141414] mb-4 leading-[1.3] whitespace-pre-line">
+                  {step.title}
+                </h3>
+                <p className="text-[16px] text-[#666666] leading-[1.6]">
+                  {step.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <a
+            href="https://app.firstresume.ai"
+            className="bg-[#141414] text-white px-[32px] py-[16px] text-[16px] font-semibold rounded-full transition-all duration-300 hover:opacity-90 active:scale-95"
+          >
+            That&apos;s it! Give it a go!
+          </a>
+        </div>
+      </section>
+
+      {/* ===== AI ALIGNMENT (dark section) ===== */}
+      <section className="bg-[#141414] py-[100px] px-6 text-white text-center">
+        <div className="max-w-[1200px] mx-auto">
+          <p className="text-[14px] font-bold text-[#0096ff] mb-4 tracking-normal">
+            What is special about us?
+          </p>
+
+          <h2 className="text-[36px] md:text-[42px] font-semibold leading-[1.2] mb-6 max-w-[800px] mx-auto text-white">
+            Our AI ensures alignment between your resume and cover letter.
+          </h2>
+
+          <p className="text-[18px] font-normal leading-[1.6] text-white/80 max-w-[850px] mx-auto mb-12">
+            While other tools generate standalone letters that might contradict
+            your resume, FirstResume analyzes your actual resume content to
+            create a perfectly matched narrative, maintaining consistency across
+            all your application materials.
+          </p>
+
+          <div className="relative mx-auto mt-8 flex justify-center">
+            <div className="w-full max-w-[600px] rounded-lg overflow-hidden border border-white/10 shadow-2xl">
+              <Image
+                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/692d73ee253c128f59ec1fb0_cover_20letter_20generato-13.png"
+                alt="FirstResume Cover Letter Generator Screenshot"
+                width={600}
+                height={315}
+                className="w-full h-auto block object-cover"
               />
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* Strengthen Your Job Applications */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h3 className="text-[28px] md:text-[36px] font-extrabold text-[#1a1a1a] leading-[1.2] mb-4">
+      {/* ===== FEATURE BLOCK 1: Save Hours (text LEFT, image RIGHT) ===== */}
+      <section className="py-[100px] bg-white overflow-hidden">
+        <div className="max-w-[1200px] mx-auto px-6">
+          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-[80px]">
+            <div className="flex-1">
+              <h2 className="text-[36px] lg:text-[42px] font-semibold text-[#1A1B1F] leading-[1.2] tracking-[-0.01em] mb-6">
+                Save Hours On Every Application.
+              </h2>
+              <p className="text-[#666666] text-[18px] leading-[1.6] mb-8 max-w-[540px]">
+                Transform cover letter writing from 45 minutes to 2 minutes,
+                letting you focus on what matters most in your job search.
+              </p>
+
+              <ul className="space-y-4 mb-10">
+                {[
+                  "One-click generation saves you hours of writing and editing",
+                  "No more staring at blank pages wondering what to write",
+                  "Focus on job searching while AI handles the writing",
+                ].map((text, i) => (
+                  <li key={i} className="flex items-start gap-3">
+                    <div className="mt-1 flex-shrink-0">
+                      <StarIcon />
+                    </div>
+                    <span className="text-[#1A1B1F] text-[16px] font-medium">
+                      {text}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+
+              <a
+                href="https://app.firstresume.ai"
+                className="inline-flex items-center justify-center bg-[#141414] text-white px-8 py-4 rounded-[12px] text-[16px] font-semibold transition-all duration-300 hover:opacity-90 active:scale-95"
+              >
+                Create your cover letter
+              </a>
+            </div>
+
+            <div className="flex-1">
+              <div className="relative w-full aspect-square max-w-[500px] mx-auto lg:ml-auto">
+                <Image
+                  src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/692e546ee175581f7f5f5b0d_Demo_20graphics_20_Square-14.jpg"
+                  alt="AI Cover Letter Generator Demo"
+                  fill
+                  className="object-contain rounded-[12px] border border-[#E5E7EB]"
+                  sizes="(max-width: 768px) 100vw, 500px"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== FEATURE BLOCK 2: Strengthen (image LEFT, text RIGHT) ===== */}
+      <section className="bg-white py-[100px] overflow-hidden">
+        <div className="max-w-[1200px] mx-auto px-6">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-[80px]">
+            <div className="w-full md:w-1/2 flex justify-center md:justify-start">
+              <div className="relative w-full max-w-[500px] aspect-square rounded-[12px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.04)]">
+                <Image
+                  src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/692e562f1dada2f69eea882e_Demo_20graphics_20_Square-15.jpg"
+                  alt="Strengthen Your Job Applications"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 500px"
+                />
+              </div>
+            </div>
+
+            <div className="w-full md:w-1/2 flex flex-col items-start text-left">
+              <h2 className="text-[36px] md:text-[42px] font-semibold leading-[1.2] tracking-[-0.01em] text-[#1A1B1F] mb-6">
                 Strengthen Your Job Applications.
-              </h3>
-              <p className="text-[#666666] text-[16px] md:text-[18px] leading-[1.6] mb-8">
-                A strong cover letter can be the deciding factor. Our AI crafts letters that complement your resume perfectly, highlighting your most relevant qualifications and demonstrating genuine interest in each role.
+              </h2>
+              <p className="text-[18px] font-normal leading-[1.6] text-[#666666] mb-8">
+                Stand out from other candidates with cover letters that showcase
+                your experience and story in the most impactful way possible.
               </p>
-              <a
-                href="https://app.firstresume.ai"
-                className="bg-[#1a1a1a] text-white px-8 py-4 rounded-full text-[16px] font-bold hover:scale-105 transition-transform duration-200 inline-block"
-              >
-                Create Your Cover Letter
-              </a>
-            </div>
-            <div className="flex justify-center">
-              <div className="bg-[#f8f7f5] rounded-[16px] p-8 w-full max-w-[460px]">
-                <img
-                  src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6744de2b0694687834a89764_screely-1732566504498.png"
-                  alt="Cover letter strengthening your application"
-                  className="w-full h-auto rounded-[8px]"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      {/* ===== FEATURE BLOCK 2: illustration LEFT, text RIGHT ===== */}
-      <section className="bg-[#f8f7f5] py-[80px] md:py-[100px]">
-        <div className="container mx-auto max-w-[1200px] px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div className="flex justify-center order-2 md:order-1">
-              <div className="bg-white rounded-[16px] p-8 w-full max-w-[460px] shadow-sm">
-                <img
-                  src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6744de2b0694687834a89764_screely-1732566504498.png"
-                  alt="Resume and cover letter consistency"
-                  className="w-full h-auto rounded-[8px]"
-                />
-              </div>
-            </div>
-            <div className="order-1 md:order-2">
-              <h3 className="text-[28px] md:text-[36px] font-extrabold text-[#1a1a1a] leading-[1.2] mb-6">
-                Perfect Resume and Letter Consistency.
-              </h3>
-              <ul className="space-y-4 mb-8">
-                <li className="flex items-start gap-4">
-                  <div className="w-6 h-6 rounded-full bg-white flex items-center justify-center flex-shrink-0 mt-0.5 border border-[#e5e5e5]">
-                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      <path d="M2 6L5 9L10 3" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </div>
-                  <span className="text-[16px] text-[#444]">Consistent messaging across documents</span>
-                </li>
-                <li className="flex items-start gap-4">
-                  <div className="w-6 h-6 rounded-full bg-white flex items-center justify-center flex-shrink-0 mt-0.5 border border-[#e5e5e5]">
-                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      <path d="M2 6L5 9L10 3" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </div>
-                  <span className="text-[16px] text-[#444]">No contradicting information</span>
-                </li>
-                <li className="flex items-start gap-4">
-                  <div className="w-6 h-6 rounded-full bg-white flex items-center justify-center flex-shrink-0 mt-0.5 border border-[#e5e5e5]">
-                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      <path d="M2 6L5 9L10 3" stroke="#1a1a1a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </div>
-                  <span className="text-[16px] text-[#444]">Unified professional narrative</span>
-                </li>
+              <ul className="space-y-4 mb-10 w-full">
+                {[
+                  "Highlight achievements that best match the job requirements",
+                  "Create natural connections with the company's values and needs",
+                  "Include relevant keywords that align with the job description",
+                ].map((text, i) => (
+                  <li key={i} className="flex items-start gap-3">
+                    <div className="mt-1 flex-shrink-0">
+                      <StarIcon />
+                    </div>
+                    <span className="text-[16px] leading-[1.5] text-[#1A1B1F] font-medium">
+                      {text}
+                    </span>
+                  </li>
+                ))}
               </ul>
+
               <a
                 href="https://app.firstresume.ai"
-                className="bg-[#1a1a1a] text-white px-8 py-4 rounded-full text-[16px] font-bold hover:scale-105 transition-transform duration-200 inline-block"
+                className="inline-flex items-center justify-center bg-[#141414] text-white rounded-full px-[32px] py-[14px] text-[16px] font-semibold transition-all duration-300 hover:opacity-90 active:scale-95"
               >
-                Get Started
+                Beat your competition
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ===== FEATURE BLOCK 3: text LEFT, illustration RIGHT ===== */}
-      <section className="bg-white py-[80px] md:py-[100px]">
-        <div className="container mx-auto max-w-[1200px] px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h3 className="text-[28px] md:text-[36px] font-extrabold text-[#1a1a1a] leading-[1.2] mb-6">
-                No More Stiff, Generic Cover Letter Templates.
-              </h3>
-              <p className="text-[#666666] text-[16px] md:text-[18px] leading-[1.6] mb-8">
-                Forget cookie-cutter templates that sound robotic. FirstResume generates cover letters that sound like you — natural, confident, and personalized. Every letter reads like it was thoughtfully written by a human, not churned out by a machine.
+      {/* ===== FEATURE BLOCK 3: Consistency (text LEFT, image RIGHT) ===== */}
+      <section className="bg-white py-[100px] overflow-hidden">
+        <div className="max-w-[1200px] mx-auto px-6">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-20">
+            <div className="w-full md:w-1/2 flex flex-col items-start text-left">
+              <h2 className="text-[32px] md:text-[42px] font-semibold leading-[1.2] tracking-[-0.01em] text-[#1A1B1F] mb-6">
+                Perfect Resume and Letter Consistency.
+              </h2>
+              <p className="text-[18px] leading-[1.6] text-[#666666] font-normal mb-8 max-w-[500px]">
+                Every cover letter perfectly complements your resume, ensuring
+                your application tells one consistent, powerful story.
               </p>
+
+              <ul className="space-y-4 mb-8 w-full">
+                {[
+                  "AI analyzes your resume to maintain consistent narratives",
+                  "No contradictions between experience descriptions",
+                  "Creates natural extensions of your resume stories",
+                ].map((text, i) => (
+                  <li key={i} className="flex items-start gap-3">
+                    <div className="mt-1 flex-shrink-0">
+                      <StarIcon />
+                    </div>
+                    <span className="text-[16px] leading-[1.5] text-[#1A1B1F] font-medium">
+                      {text}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+
               <a
                 href="https://app.firstresume.ai"
-                className="bg-[#1a1a1a] text-white px-8 py-4 rounded-full text-[16px] font-bold hover:scale-105 transition-transform duration-200 inline-block"
+                className="inline-flex items-center justify-center bg-[#141414] text-white px-8 py-4 rounded-full text-base font-semibold transition-all duration-300 hover:opacity-90 active:scale-95"
               >
-                Create Your Cover Letter
+                Start now
               </a>
             </div>
-            <div className="flex justify-center">
-              <img
-                src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6731ded82cf0cde8f25b019e_FirstResume%20glossary%20Graphics%20wide.avif"
-                alt="Natural, human-sounding cover letters"
-                className="w-[360px] h-auto"
+
+            <div className="w-full md:w-1/2 flex justify-center md:justify-end">
+              <div className="relative w-full max-w-[540px] aspect-square rounded-[12px] overflow-hidden border border-[#E5E7EB]">
+                <Image
+                  src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/692e53b67c45378ce43c713f_Demo_20graphics_20_Square-16.jpg"
+                  alt="Resume and Letter Consistency"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 540px"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== FEATURE BLOCK 4: No Generic Templates (image LEFT, text RIGHT) ===== */}
+      <section className="bg-white py-[100px] overflow-hidden">
+        <div className="max-w-[1200px] mx-auto px-6">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20">
+            <div className="w-full lg:w-1/2 flex justify-center lg:justify-start">
+              <Image
+                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/692e581f848d9b7de0aab630_Demo_20graphics_20_Square-17.jpg"
+                alt="AI Cover Letter Customization"
+                width={560}
+                height={560}
+                className="rounded-[12px] border border-gray-100 object-contain w-full h-auto max-w-[560px]"
               />
+            </div>
+
+            <div className="w-full lg:w-1/2 flex flex-col items-start text-left">
+              <h2 className="text-[32px] md:text-[42px] font-semibold leading-[1.2] tracking-[-0.01em] text-[#1a1b1f] mb-6">
+                No More Stiff, Generic Cover Letter Templates.
+              </h2>
+              <p className="text-[18px] font-normal leading-[1.6] text-[#666666] mb-8">
+                Say goodbye to stiff, cookie-cutter cover letters. Create
+                natural, conversational writing that actually sounds human.
+              </p>
+
+              <ul className="space-y-4 mb-10 w-full">
+                {[
+                  "Fresh, personalized content instead of overused templates",
+                  "Natural language that engages hiring managers",
+                  "Professional yet conversational tone that stands out",
+                ].map((text, i) => (
+                  <li key={i} className="flex items-start gap-4">
+                    <div className="mt-1 flex-shrink-0">
+                      <StarIcon />
+                    </div>
+                    <span className="text-[16px] leading-[1.5] text-[#1a1b1f] font-normal">
+                      {text}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+
+              <a
+                href="https://app.firstresume.ai"
+                className="inline-flex items-center justify-center bg-[#141414] text-white px-8 py-4 rounded-full text-[16px] font-semibold transition-all duration-300 hover:opacity-90 active:scale-95"
+              >
+                Personalize today
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       {/* ===== TESTIMONIALS ===== */}
-      <section className="bg-white py-[80px] lg:py-[100px]">
-        <div className="container mx-auto px-6 max-w-[1248px]">
+      <section className="bg-white py-[100px]">
+        <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center mb-12">
-            <p className="text-[#0099ff] text-[14px] font-semibold tracking-wide uppercase mb-3">
+            <p className="text-[14px] font-bold text-[#0096ff] mb-4 uppercase tracking-normal">
               What our users say
             </p>
-            <h2 className="text-[36px] lg:text-[42px] font-extrabold text-[#1a1a1a] mb-10">
+            <h2 className="text-[36px] md:text-[42px] font-semibold text-[#1a1b1f] mb-8 tracking-tight">
               Loved by the community.
             </h2>
             <div className="flex justify-center mb-12">
               <img
-                src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6731ded82cf0cde8f25b019e_FirstResume%20glossary%20Graphics%20wide.avif"
-                alt="Diverse group of young people"
-                className="object-contain w-[422px] h-auto"
+                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6731ded82cf0cde8f25b019e_FirstResume%20glossary%20Graphics%20wide.avif"
+                alt="Community illustration"
+                className="w-[422px] max-w-full h-auto"
               />
             </div>
           </div>
 
-          {/* Testimonials Grid */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
-            <div className="bg-[#f9f9f7] rounded-[12px] p-8 lg:p-10 flex flex-col justify-between min-h-[360px]">
+          {/* Testimonial cards */}
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 mb-16">
+            <div className="md:col-span-6 bg-[#f8f8f7] rounded-[12px] p-8 flex flex-col justify-between shadow-[0_4px_20px_rgba(0,0,0,0.04)]">
               <div>
-                <p className="text-[20px] lg:text-[24px] font-bold text-[#1a1a1a] leading-[1.3] mb-6">
-                  &quot;We partner with FirstResume because they are the most seamless CV polishing tool in the market empowered by AI&quot;
+                <p className="text-[24px] font-medium leading-[1.4] text-[#1a1b1f] mb-6">
+                  &quot;We partner with FirstResume because they are the most
+                  seamless CV polishing tool in the market empowered by
+                  AI&quot;
                 </p>
-                <a href="#" className="text-[#0099ff] text-[16px] font-semibold hover:underline inline-block mb-6">
+                <a
+                  href="#"
+                  className="text-[14px] font-semibold text-[#0096ff] hover:underline mb-8 inline-block"
+                >
                   Read more
                 </a>
               </div>
-              <div className="mt-auto">
-                <img
-                  src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/68de3ca77db09da719256750_CUHK%20MBA%20logo.png"
-                  alt="CUHK MBA Programme"
-                  className="h-[40px] w-auto object-contain opacity-80"
-                />
+              <div className="flex items-center gap-4 mt-8">
+                <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#e5e7eb] bg-white">
+                  <img
+                    src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6718cca0376447dc5a6284a9_FirstResume_pricing_graph-19.avif"
+                    alt="CUHK MBA Programme"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <h3 className="text-[18px] font-bold text-[#141414]">
+                  CUHK MBA Programme
+                </h3>
               </div>
             </div>
 
-            <div className="flex flex-col gap-6">
-              <div className="bg-[#f9f9f7] rounded-[12px] p-8 flex flex-col justify-between flex-1">
-                <p className="text-[16px] lg:text-[18px] text-[#1a1a1a] leading-[1.5] mb-6">
-                  &quot;Tried chatgpt for weeks and got zero interviews... FirstResume got me 3 callbacks in the first month?? actually sounds like me and takes 2 mins. worth every $$&quot;
+            <div className="md:col-span-6 grid grid-rows-2 gap-6">
+              <div className="bg-[#f8f8f7] rounded-[12px] p-8 flex flex-col justify-between shadow-[0_4px_20px_rgba(0,0,0,0.04)]">
+                <p className="text-[16px] leading-[1.6] text-[#666666] mb-6 italic">
+                  &quot;Tried chatgpt for weeks and got zero interviews...
+                  FirstResume got me 3 callbacks in the first month?? actually
+                  sounds like me and takes 2 mins. worth every $$&quot;
                 </p>
-                <div>
-                  <div className="text-[16px] font-bold text-[#1a1a1a]">Sarah</div>
-                  <div className="text-[14px] text-[#666666]">Product Manager @ Google</div>
+                <div className="flex items-center gap-4">
+                  <div className="relative w-10 h-10 rounded-full overflow-hidden border border-[#e5e7eb] bg-white">
+                    <img
+                      src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6718cca073a7e06ce18ffd50_FirstResume_pricing_graph-20.avif"
+                      alt="Sarah"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div>
+                    <div className="text-[14px] font-bold text-[#1a1b1f]">
+                      Sarah
+                    </div>
+                    <div className="text-[12px] text-[#666666]">
+                      Product Manager @ Google
+                    </div>
+                  </div>
                 </div>
               </div>
-              <div className="bg-[#f9f9f7] rounded-[12px] p-8 flex flex-col justify-between flex-1">
-                <p className="text-[16px] lg:text-[18px] text-[#1a1a1a] leading-[1.5] mb-6">
-                  &quot;Been using FirstResume for the past month and wow... applied to 40 jobs already and got 4 interviews! Usually I&apos;d spend forever tweaking each resume but this does it so much better than I could.&quot;
+
+              <div className="bg-[#f8f8f7] rounded-[12px] p-8 flex flex-col justify-between shadow-[0_4px_20px_rgba(0,0,0,0.04)]">
+                <p className="text-[16px] leading-[1.6] text-[#666666] mb-6 italic">
+                  &quot;Been using FirstResume for the past month and wow...
+                  applied to 40 jobs already and got 4 interviews! Usually
+                  I&apos;d spend forever tweaking each resume but this does it
+                  so much better than I could.&quot;
                 </p>
-                <div>
-                  <div className="text-[16px] font-bold text-[#1a1a1a]">Michael</div>
-                  <div className="text-[14px] text-[#666666]">Business Analyst @ PwC</div>
+                <div className="flex items-center gap-4">
+                  <div className="relative w-10 h-10 rounded-full overflow-hidden border border-[#e5e7eb] bg-white">
+                    <img
+                      src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6718cca11021c08545ed4b0a_FirstResume_pricing_graph-21.avif"
+                      alt="Michael"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div>
+                    <div className="text-[14px] font-bold text-[#1a1b1f]">
+                      Michael
+                    </div>
+                    <div className="text-[12px] text-[#666666]">
+                      Business Analyst @ PwC
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -450,28 +598,30 @@ export default function AiCoverLetterGeneratorPage() {
 
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
-            <div className="bg-[#f9f9f7] py-8 rounded-[12px] text-center border border-[#e5e5e5]">
-              <div className="text-[32px] font-extrabold text-[#1a1a1a] leading-none mb-1">562,192</div>
-              <div className="text-[14px] text-[#666666] font-medium uppercase tracking-wider">Users</div>
-            </div>
-            <div className="bg-[#f9f9f7] py-8 rounded-[12px] text-center border border-[#e5e5e5]">
-              <div className="text-[32px] font-extrabold text-[#1a1a1a] leading-none mb-1">4.9/5</div>
-              <div className="text-[14px] text-[#666666] font-medium uppercase tracking-wider">Rating</div>
-            </div>
-            <div className="bg-[#f9f9f7] py-8 rounded-[12px] text-center border border-[#e5e5e5]">
-              <div className="text-[32px] font-extrabold text-[#1a1a1a] leading-none mb-1">39</div>
-              <div className="text-[14px] text-[#666666] font-medium uppercase tracking-wider">Countries</div>
-            </div>
-            <div className="bg-[#f9f9f7] py-8 rounded-[12px] text-center border border-[#e5e5e5]">
-              <div className="text-[32px] font-extrabold text-[#1a1a1a] leading-none mb-1">625,000+</div>
-              <div className="text-[14px] text-[#666666] font-medium uppercase tracking-wider">Job applications</div>
-            </div>
+            {[
+              { num: "562,192", label: "Users" },
+              { num: "4.9/5", label: "Rating" },
+              { num: "39", label: "Countries" },
+              { num: "625,000+", label: "Job applications" },
+            ].map((stat, i) => (
+              <div
+                key={i}
+                className="bg-[#f8f8f7] p-8 rounded-[12px] text-center border border-[#e5e7eb]/50"
+              >
+                <div className="text-[32px] font-bold text-[#141414] mb-1">
+                  {stat.num}
+                </div>
+                <div className="text-[14px] font-bold text-[#666666] uppercase">
+                  {stat.label}
+                </div>
+              </div>
+            ))}
           </div>
 
           <div className="flex justify-center">
             <a
               href="https://app.firstresume.ai"
-              className="bg-[#1a1a1a] text-white px-8 py-4 rounded-full text-[16px] font-bold hover:scale-105 transition-transform duration-200"
+              className="inline-flex items-center justify-center bg-[#141414] text-white px-8 py-4 rounded-full text-[16px] font-semibold hover:opacity-90 transition-all duration-300 active:scale-95"
             >
               See for yourself
             </a>
@@ -479,108 +629,138 @@ export default function AiCoverLetterGeneratorPage() {
         </div>
       </section>
 
-      {/* ===== MORE THAN A COVER LETTER ===== */}
-      <section className="bg-white py-[80px] md:py-[100px]">
-        <div className="container mx-auto max-w-[1200px] px-6">
+      {/* ===== MORE THAN A COVER LETTER + JOB HUNT AGENT ===== */}
+      <section className="py-[100px] bg-white">
+        <div className="max-w-[1200px] mx-auto px-6">
           <div className="mb-12">
-            <p className="text-[#0099FF] text-[14px] font-semibold mb-4 tracking-tight">
+            <span className="text-[14px] font-bold text-[#0096ff] mb-4 block leading-[1.4]">
               Simply brilliant.
-            </p>
-            <h2 className="text-[32px] md:text-[42px] font-extrabold text-[#1A1A1A] leading-[1.2] mb-6 max-w-[800px]">
-              More than a cover letter generator.{" "}
-              <br className="hidden md:block" />
+            </span>
+            <h2 className="text-[36px] md:text-[42px] font-semibold text-[#1a1b1f] mb-6 leading-[1.2] max-w-[800px]">
+              More than a cover letter generator. <br />
               An AI Job Hunt Agent.
             </h2>
-            <p className="text-[#666666] text-[18px] leading-[1.6] max-w-[700px]">
-              FirstResume is the most intelligent AI in the market that automates every step of your application while giving you personalised insights to maximise your chances with minimal effort.
+            <p className="text-[18px] text-[#666666] leading-[1.6] max-w-[800px]">
+              FirstResume is the most intelligent AI in the market that automates
+              every step of your application while giving you personalised
+              insights to maximise your chances with minimal effort.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
-            <div className="bg-[#F9F9F7] rounded-[12px] p-8 md:p-10 flex flex-col justify-between">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+            {/* Main card */}
+            <div className="bg-white border border-[#e5e7eb] rounded-[12px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] flex flex-col justify-between min-h-[500px]">
               <div>
-                <h3 className="text-[24px] font-bold text-[#1A1A1A] mb-4">End-to-End Solution.</h3>
-                <p className="text-[#666666] text-[18px] leading-[1.6] mb-8">
-                  Prepares everything you possibly need with your job application in a one-click streamline experience.
+                <h3 className="text-[24px] font-semibold text-[#1a1b1f] mb-4">
+                  End-to-End Solution.
+                </h3>
+                <p className="text-[16px] text-[#666666] leading-[1.5] mb-6">
+                  Prepares everything you possibly need with your job application
+                  in a one-click streamline experience.
                 </p>
-                <div className="flex flex-wrap gap-2">
-                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#E8F4FD] text-[#0099FF] border border-[#B8DFFB]">AI Resume Builder</span>
-                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#FDE8E8] text-[#DC2626] border border-[#FBBBB8]">Cover Letter Generator</span>
-                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#F3F4F6] text-[#6B7280] border border-[#D1D5DB]">Interview Preparation</span>
-                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#FEF9E7] text-[#B45309] border border-[#FDE68A]">Compatibility Analysis</span>
-                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#E8F4FD] text-[#0099FF] border border-[#B8DFFB]">AI Job Application Tracker</span>
-                  <span className="px-4 py-2 rounded-full text-[13px] font-semibold bg-[#F3F4F6] text-[#6B7280] border border-[#D1D5DB]">and more ...</span>
+                <div className="flex flex-wrap gap-2 mb-10">
+                  <span className="px-3 py-1 bg-[#e0f2fe] text-[#0369a1] text-[12px] font-bold rounded-full">
+                    AI Resume Builder
+                  </span>
+                  <span className="px-3 py-1 bg-[#dcfce7] text-[#15803d] text-[12px] font-bold rounded-full">
+                    Cover Letter Generator
+                  </span>
+                  <span className="px-3 py-1 bg-[#fef9c3] text-[#a16207] text-[12px] font-bold rounded-full">
+                    Interview Preparation
+                  </span>
+                  <span className="px-3 py-1 bg-[#fee2e2] text-[#b91c1c] text-[12px] font-bold rounded-full">
+                    Compatibility Analysis
+                  </span>
+                  <span className="px-3 py-1 bg-[#f3e8ff] text-[#7e22ce] text-[12px] font-bold rounded-full">
+                    AI Job Application Tracker
+                  </span>
+                  <span className="px-3 py-1 bg-[#f8f8f7] text-[#666666] text-[12px] font-bold rounded-full">
+                    and more ...
+                  </span>
                 </div>
               </div>
-            </div>
-
-            <div className="flex flex-col gap-8">
-              <div className="bg-white border border-[#E5E5E5] rounded-[12px] p-8">
-                <h3 className="text-[22px] font-bold text-[#1A1A1A] mb-3">As Thoughtful As A Human.</h3>
-                <p className="text-[#666666] text-[16px] leading-[1.6]">
-                  FirstResume gives you human-level analysis and feedback, and guide that catches what you missed for perfect applications.
-                </p>
-              </div>
-              <div className="bg-white border border-[#E5E5E5] rounded-[12px] p-8">
-                <h3 className="text-[22px] font-bold text-[#1A1A1A] mb-3">Perfectly Tailored, Every Time.</h3>
-                <p className="text-[#666666] text-[16px] leading-[1.6]">
-                  Analyzes each job and highlights your most relevant experiences that perfectly match what employers want.
-                </p>
+              <div className="mt-auto relative w-full h-[200px]">
+                <Image
+                  src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6797515914ca99581c4b3516_FR_20end_20to_20end-22.avif"
+                  alt="End to End Solution"
+                  fill
+                  className="object-contain object-left-bottom"
+                />
               </div>
             </div>
-          </div>
 
-          <div className="flex flex-col items-center">
-            <img
-              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/67d92b140562f386df7fd462_FR%20Graphics%20(2).avif"
-              alt="Person at desk illustration"
-              className="w-[200px] h-auto mb-8"
-            />
-            <a
-              href="https://app.firstresume.ai"
-              className="bg-black text-white text-[16px] font-semibold px-8 py-4 rounded-full hover:opacity-90 transition-all"
-            >
-              Experience the magic
-            </a>
+            {/* Right column */}
+            <div className="flex flex-col gap-6 h-full">
+              <div className="bg-white border border-[#e5e7eb] rounded-[12px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] flex-1">
+                <h3 className="text-[20px] font-semibold text-[#1a1b1f] mb-3">
+                  As Thoughtful As A Human.
+                </h3>
+                <p className="text-[16px] text-[#666666] leading-[1.5]">
+                  FirstResume gives you human-level analysis and feedback, and
+                  guide that catches what you missed for perfect applications.
+                </p>
+              </div>
+              <div className="bg-white border border-[#e5e7eb] rounded-[12px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] flex-1">
+                <h3 className="text-[20px] font-semibold text-[#1a1b1f] mb-3">
+                  Perfectly Tailored, Every Time.
+                </h3>
+                <p className="text-[16px] text-[#666666] leading-[1.5]">
+                  Analyzes each job and highlights your most relevant experiences
+                  that perfectly match what employers want.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* ===== FEATURES GRID ===== */}
-      <section className="bg-white py-[80px] lg:py-[120px] px-6">
-        <div className="max-w-[1200px] mx-auto">
+      <section className="bg-white py-[100px]">
+        <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center mb-16">
-            <p className="text-[#0099ff] text-[14px] font-semibold tracking-wide uppercase mb-3">
+            <span className="text-[#0096ff] text-[14px] font-bold uppercase tracking-wide mb-4 block">
               Features
-            </p>
-            <h2 className="text-[32px] md:text-[42px] font-extrabold leading-[1.2] tracking-[-0.02em] text-[#1a1a1a] mb-4">
-              Everything you need to land your dream job.
+            </span>
+            <h2 className="text-[#1A1B1F] text-[36px] md:text-[42px] font-semibold leading-[1.2] mb-6 tracking-[-0.01em]">
+              Everything you need <br /> to land your dream job.
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
             {features.map((feature, index) => (
-              <div key={index} className="flex flex-col items-start">
-                <div className="mb-4 h-[40px] flex items-center">
-                  <img src={feature.icon} alt={feature.title} className="h-[36px] w-auto" />
+              <div
+                key={index}
+                className="bg-[#f8f8f7] rounded-[12px] p-8 flex flex-col h-full transition-all duration-300 hover:shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:-translate-y-1"
+              >
+                <div className="mb-6">
+                  <Image
+                    src={feature.icon}
+                    alt={feature.title}
+                    width={32}
+                    height={32}
+                    className="object-contain"
+                  />
                 </div>
-                <h3 className="text-[18px] font-bold leading-[1.3] text-[#1a1a1a] mb-2">
+                <h3 className="text-[#1A1B1F] text-[20px] font-bold mb-3 leading-[1.4]">
                   {feature.title}
                 </h3>
-                <p className="text-[#666666] text-[15px] leading-[1.5] mb-4">
+                <p className="text-[#666666] text-[16px] leading-[1.6] mb-6 flex-grow">
                   {feature.description}
                 </p>
-                <a href="https://app.firstresume.ai" className="text-[#0099ff] text-[14px] font-semibold hover:underline">
+                <a
+                  href="#"
+                  className="text-[#0096ff] text-[14px] font-semibold hover:underline mt-auto inline-flex items-center"
+                >
                   Learn more
                 </a>
               </div>
             ))}
           </div>
 
-          <div className="mt-16 flex justify-center">
+          <div className="flex justify-center">
             <a
               href="https://app.firstresume.ai"
-              className="inline-flex items-center justify-center bg-[#111111] text-white px-8 py-[14px] rounded-full font-semibold text-[16px] transition-opacity hover:opacity-90"
+              className="bg-[#141414] text-white px-8 py-4 text-[16px] font-semibold leading-[1] hover:opacity-90 transition-all rounded-full"
             >
               Get Started Today
             </a>
@@ -589,37 +769,23 @@ export default function AiCoverLetterGeneratorPage() {
       </section>
 
       {/* ===== FAQ ===== */}
-      <section className="bg-[#f8f7f5] py-[80px] md:py-[120px]">
-        <div className="container mx-auto max-w-[1200px] px-6">
-          <h2 className="text-[32px] md:text-[42px] font-bold text-black mb-12 text-center">
+      <section className="bg-white py-[100px]">
+        <div className="max-w-[1200px] mx-auto px-6">
+          <h2 className="text-[36px] md:text-[42px] font-semibold text-[#1a1b1f] mb-12 text-center">
             Frequently Asked Questions
           </h2>
 
-          <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-6">
             {coverLetterFaqItems.map((item, index) => (
               <div
                 key={index}
-                className="bg-white rounded-[20px] border border-[#e5e7eb] overflow-hidden transition-all duration-300"
+                className="bg-[#f8f8f7] rounded-[12px] p-8 md:p-12 shadow-[0_4px_20px_rgba(0,0,0,0.04)]"
               >
-                <button
-                  onClick={() => setOpenFaq(openFaq === index ? null : index)}
-                  className="w-full flex items-center justify-between p-6 md:p-8 text-left cursor-pointer"
-                >
-                  <h3 className="text-[17px] md:text-[19px] font-bold text-black pr-8 leading-[1.4]">
-                    {item.question}
-                  </h3>
-                  <div className={`flex-shrink-0 w-8 h-8 rounded-full bg-black flex items-center justify-center transition-transform duration-300 ${openFaq === index ? "rotate-45" : ""}`}>
-                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                      <path d="M7 1V13M1 7H13" stroke="white" strokeWidth="2" strokeLinecap="round" />
-                    </svg>
-                  </div>
-                </button>
-                <div className={`overflow-hidden transition-all duration-300 ease-in-out ${openFaq === index ? "max-h-[2000px] opacity-100" : "max-h-0 opacity-0"}`}>
-                  <div className="px-6 md:px-8 pb-6 md:pb-8">
-                    <div className="text-[15px] md:text-[16px] leading-[1.7] text-[#666666] whitespace-pre-line">
-                      {item.answer}
-                    </div>
-                  </div>
+                <h3 className="text-[24px] font-semibold leading-[1.4] text-[#1a1b1f] mb-6">
+                  {item.question}
+                </h3>
+                <div className="text-[18px] leading-[1.6] text-[#666666] whitespace-pre-line">
+                  {item.answer}
                 </div>
               </div>
             ))}
@@ -628,23 +794,36 @@ export default function AiCoverLetterGeneratorPage() {
       </section>
 
       {/* ===== FINAL CTA ===== */}
-      <section className="bg-white py-[80px] md:py-[120px]">
-        <div className="container mx-auto max-w-[1200px] px-6 text-center">
-          <h2 className="text-[36px] md:text-[52px] font-extrabold text-[#1a1a1a] leading-[1.1] tracking-[-0.02em] mb-8">
+      <section className="bg-white py-[100px] flex flex-col items-center overflow-hidden">
+        <div className="max-w-[1200px] mx-auto px-6 text-center">
+          <h2 className="text-[36px] md:text-[42px] font-semibold leading-[1.2] tracking-[-0.01em] text-[#1a1b1f] mb-8">
             Your success begins here.
           </h2>
-          <a
-            href="https://app.firstresume.ai"
-            className="bg-[#1a1a1a] text-white px-10 py-4 rounded-full text-[16px] font-bold hover:scale-105 transition-transform duration-200 inline-block mb-12"
+
+          <div className="mb-14">
+            <a
+              href="https://app.firstresume.ai"
+              className="inline-flex items-center justify-center rounded-full bg-[#141414] px-8 py-3.5 text-base font-semibold text-white transition-all duration-300 hover:opacity-90 active:scale-95"
+            >
+              Get Started Now
+            </a>
+          </div>
+
+          <div
+            className="relative w-full max-w-[1040px] mx-auto rounded-[24px] overflow-hidden"
+            style={{
+              backgroundColor: "#abcdeb61",
+              padding: "40px 40px 0px 40px",
+            }}
           >
-            Get Started Now
-          </a>
-          <div className="max-w-[900px] mx-auto rounded-[16px] overflow-hidden shadow-2xl">
-            <img
-              src="https://cdn.prod.website-files.com/67065b18171e78a558433e90/6744de2b0694687834a89764_screely-1732566504498.png"
-              alt="FirstResume dashboard"
-              className="w-full h-auto"
-            />
+            <div className="relative w-full aspect-[1040/560] shadow-2xl rounded-t-[12px] overflow-hidden border border-white/20">
+              <Image
+                src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/3cede011-02d0-436d-8d5d-66ecb52fb49b-firstresume-ai/assets/images/6909cee02cee4c3dfd8d0d18_Untitled_20presentation_2-25.png"
+                alt="FirstResume Dashboard Preview"
+                fill
+                className="object-cover object-top"
+              />
+            </div>
           </div>
         </div>
       </section>
