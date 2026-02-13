@@ -1,25 +1,24 @@
 "use client";
 
 import React from 'react';
-import Image from 'next/image';
 
 const BlogNewsletter = () => {
   const blogs = [
     {
       id: 1,
-      image: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/6710db4448552309101d2d0c_The%20AI%20Resume%20Builder%20Checklist%20Five%20Features%20to%20Look%20for%20Beyond%20ATS%20Optimization-p-500.avif',
+      image: 'https://cdn.prod.website-files.com/6715d1ce26aa295359faca06/69845809eaaa2a7ec856ed7d_The%20AI%20Resume%20Builder%20Checklist%20Five%20Features%20to%20Look%20for%20Beyond%20ATS%20Optimization.png',
       category: 'Resume Writing',
       title: 'The AI Resume Builder Checklist: Five Features to Look for Beyond ATS Optimization',
     },
     {
       id: 2,
-      image: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/6710db4542ee59695ef379d7_How%20to%20Write%20a%20Resume%20When%20Your%20Experience%20Is%20Only%20Freelance%20or%20Contract%20Work-p-500.avif',
+      image: 'https://cdn.prod.website-files.com/6715d1ce26aa295359faca06/698455552bcfa657298bb0a0_Gemini_Generated_Image_691hxc691hxc691h.png',
       category: 'Resume Writing',
       title: 'How to Write a Resume When Your Experience Is Only Freelance or Contract Work',
     },
     {
       id: 3,
-      image: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/6797b5d4060824b238618197_CES%20Wide.avif',
+      image: 'https://cdn.prod.website-files.com/6715d1ce26aa295359faca06/6979abc922e246d913becfdf_6979aaedbd7375f6b717c669_03058d30.png',
       category: 'Resume Writing',
       title: 'CES 2026 Highlights: Booth Conversations Reveal Career Insights and Job Search Trends',
     },
@@ -84,7 +83,7 @@ const BlogNewsletter = () => {
                 Subscribe to our newsletter
               </h3>
               <p className="text-[#666666] text-[16px] mb-8 max-w-[400px]">
-                We frequently write blogs that help our community with their career growth! Don't miss out!
+                We frequently write blogs that help our community with their career growth! Don&apos;t miss out!
               </p>
             </div>
             <form className="flex flex-col sm:flex-row gap-3 mt-auto" onSubmit={(e) => e.preventDefault()}>
