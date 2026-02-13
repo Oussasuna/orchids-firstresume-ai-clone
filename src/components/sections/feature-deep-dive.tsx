@@ -4,20 +4,19 @@ import Image from 'next/image';
 const features = [
   {
     id: 'ai-resume',
-    badge: 'Save 60 min per application',
+    badge: 'Perfect application in seconds',
     badgeColor: '#0099FF',
     title: 'One-click Perfect AI Resume.',
     description:
-      'Our AI analyzes each job description and intelligently restructures your experience, skills, and achievements to create a perfectly tailored resume every time.',
+      'Land more interviews with an AI resume tailored for every job that highlights your relevant skills based on your profile.',
     bullets: [
       'Keyword matched to job description',
       'ATS optimised formatting',
       'Save 60 minutes per application',
       'Perfectly formatted professional templates',
     ],
-    cta: 'Build your perfect resume',
-    image:
-      'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/6881eedc8d0ee7cdfc9bb599_20250724_FR_demo_resume_b-29.png',
+    cta: 'Create Your Perfect Application',
+    image: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/6881eedc8d0ee7cdfc9bb599_20250724_FR_demo_resume_buiilder.png',
     imageAlt: 'AI Resume Builder screenshot',
   },
   {
@@ -26,7 +25,7 @@ const features = [
     badgeColor: '#FF4D00',
     title: 'Zero-effort AI Job Application Tracker.',
     description:
-      'The best application tracker on the market that automatically organises key information from the job description with AI. No more spreadsheets.',
+      'Best application tracker on the market that automatically organises key information from the job description with AI.',
     bullets: [
       'No manual data entry with spreadsheets',
       'Action checklists to help you stay ahead',
@@ -34,26 +33,24 @@ const features = [
       'Visual pipeline of all your applications',
     ],
     cta: 'Organize your job search',
-    image:
-      'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/6881eedbc7f4e061c68a6911_20250724_FR_demo_applicat-30.png',
+    image: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/6881eedbc7f4e061c68a6911_20250724_FR_demo_application_tracker.png',
     imageAlt: 'Job Application Tracker screenshot',
   },
   {
     id: 'match-analysis',
-    badge: 'Know your chances',
+    badge: 'Analyze, achieve and Advance',
     badgeColor: '#22C55E',
     title: 'Comprehensive AI Job Match Analysis.',
     description:
-      'Understand exactly how well your profile matches any job with a detailed compatibility breakdown, including strengths, weaknesses, and recommended actions.',
+      'Maximise your chance of success with each application by unlocking exclusive insights about yourself and the job.',
     bullets: [
       'Compatibility score for every application',
       'Strengths and weaknesses breakdown',
       'Recommended actions to improve your chances',
       'Skill gap identification',
     ],
-    cta: 'Analyze your compatibility',
-    image:
-      'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/679739f127af4dee8301df1f_FR_20Toolbox-26.avif',
+    cta: 'Create Your Perfect Application',
+    image: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/6881eedbbc336acac57068aa_20250724_FR_demo_compatibility.png',
     imageAlt: 'Job Match Analysis screenshot',
   },
   {
@@ -62,16 +59,15 @@ const features = [
     badgeColor: '#0099FF',
     title: 'AI Interview Prep & Company Research.',
     description:
-      'Impress your interviewer by practicing AI-predicted interview questions, understanding key concepts, and leveraging automated company research.',
+      'Impress your interviewer by practicing AI predicted interview questions, concepts with automated company research.',
     bullets: [
       'AI company research that shows motivation',
       'Practice questions with AI sample responses',
       'Recommended questions for you to ask',
       'Key concept explanations for the role',
     ],
-    cta: 'Prepare for your interview',
-    image:
-      'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/8d4b97f1-38d4-4ea8-b0d7-3811dc117c69-firstresume-ai/assets/images/6797515914ca99581c4b3516_FR_20end_20to_20end-25.avif',
+    cta: 'Create Your Perfect Application',
+    image: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/6881eedc2d46abe5ce23d39a_20250724_FR_demo_interview.png',
     imageAlt: 'Interview Prep screenshot',
   },
 ];
@@ -90,7 +86,6 @@ export default function FeatureDeepDive() {
                   isReversed ? 'md:flex-row-reverse' : 'md:flex-row'
                 } items-center gap-10 md:gap-16`}
               >
-                {/* Text Content */}
                 <div className="flex-1 w-full">
                   <div
                     className="text-[13px] font-bold mb-3 flex items-center gap-2"
@@ -114,7 +109,7 @@ export default function FeatureDeepDive() {
                         key={i}
                         className="flex items-start gap-3 text-[15px] font-medium text-[#1a1a1a]"
                       >
-                        <span className="text-black mt-0.5 flex-shrink-0">✦</span>
+                        <span className="text-black mt-0.5 flex-shrink-0">&#10022;</span>
                         {bullet}
                       </li>
                     ))}
@@ -127,7 +122,6 @@ export default function FeatureDeepDive() {
                   </a>
                 </div>
 
-                {/* Image */}
                 <div className="flex-1 w-full">
                   <div className="relative w-full aspect-[4/3] rounded-[16px] overflow-hidden border border-[#e5e5e5] shadow-soft bg-[#f9f9f7]">
                     <Image
