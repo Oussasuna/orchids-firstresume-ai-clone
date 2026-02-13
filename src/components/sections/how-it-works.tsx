@@ -3,75 +3,65 @@ import React from 'react';
 const HowItWorks = () => {
   const steps = [
     {
-      id: 1,
-      content: 'Log in to your Loopcv account to access your dashboard',
+      id: 'step-1',
+      number: 'Step 1:',
+      title: 'Create a profile',
+      description: 'Create your profile by uploading an existing resume or create one from scratch using our resume builder.',
+      icon: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/67076694d34ec132a9171b98_icons.svg',
     },
     {
-      id: 2,
-      content: 'Find the job match that interests you',
+      id: 'step-2',
+      number: 'Step 2:',
+      title: 'Find a job post',
+      description: 'Start searching for jobs anywhere you want and paste the job description in the box in FirstResume.',
+      icon: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/67076429ed07576cd6db828e_9.svg',
     },
     {
-      id: 3,
-      content: 'Start your AI Mock Interview and practice for success',
+      id: 'step-3',
+      number: 'Step 3:',
+      title: 'One click .. and done',
+      description: 'One click, and we will track your job with AI, analyse your compatibility, create your perfect resume and more, ready to apply.',
+      icon: 'https://cdn.prod.website-files.com/67065b18171e78a558433e90/6707642926c2f09fcad827ca_8.svg',
     },
   ];
 
   return (
-    <section className="section section-padding bg-secondary flex flex-col items-center">
-      <div className="container">
-        {/* Section Heading */}
-        <div className="text-center mb-16">
-          <h2 className="text-[36px] font-bold leading-[1.3] text-black mb-4">
-            How It Works
-          </h2>
-          <p className="text-[18px] text-[#555555] max-w-[65ch] mx-auto leading-[1.6]">
-            Follow these simple steps to start your AI Mock Interview and get instant feedback tailored to your job matches.
+    <section className="bg-white py-[80px] md:py-[100px]">
+      <div className="container mx-auto px-6 max-w-[1200px] flex flex-col items-center">
+        <div className="text-center mb-12">
+          <p className="text-[#0099ff] text-[14px] font-semibold tracking-wide uppercase mb-2">
+            How it works?
           </p>
+          <h2 className="text-[#1a1a1a] text-[42px] font-bold leading-[1.2] tracking-[-0.02em]">
+            Perfect applications in one click.
+          </h2>
         </div>
 
-        {/* Process Steps Layout */}
-        <div className="relative mb-16">
-          {/* Connecting Line (Desktop) */}
-          <div className="hidden md:block absolute top-[20px] left-[15%] right-[15%] h-[1px] bg-[#e1e8ed] z-0" />
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 relative z-10">
-            {steps.map((step) => (
-              <div key={step.id} className="flex flex-col items-center text-center">
-                {/* Numbered Circle */}
-                <div className="w-[40px] height-[40px] min-h-[40px] bg-[#4a90e2] text-white rounded-full flex items-center justify-center font-bold text-[16px] mb-6 shadow-sm">
-                  {step.id}
-                </div>
-                
-                {/* Step Description */}
-                <div className="text-[15px] font-medium leading-[1.6] text-black px-4 max-w-[280px]">
-                  {step.content}
-                </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 w-full">
+          {steps.map((step) => (
+            <div key={step.id} className="flex flex-col items-center text-center p-4">
+              <div className="mb-6 h-[48px] flex items-center justify-center">
+                <img src={step.icon} alt={step.title} className="h-full w-auto object-contain" />
               </div>
-            ))}
-          </div>
+              <h3 className="text-[#1a1a1a] text-[24px] font-bold leading-[1.2] mb-4">
+                {step.number} <br /> {step.title}
+              </h3>
+              <p className="text-[#666666] text-[18px] font-normal leading-[1.6]">
+                {step.description}
+              </p>
+            </div>
+          ))}
         </div>
 
-        {/* CTA Button */}
-        <div className="flex justify-center mt-4">
+        <div className="flex justify-center">
           <a
-            href="https://app.loopcv.pro/signup?lp_source=ai-mock-interview-landing-page"
-            className="btn-primary inline-flex items-center justify-center bg-black text-white px-[30px] py-[12px] rounded-[8px] font-semibold text-[16px] transition-opacity duration-200 hover:opacity-85 no-underline"
+            href="https://app.firstresume.ai"
+            className="bg-black text-white text-[16px] font-semibold px-8 py-4 rounded-full transition-transform duration-200 hover:scale-[1.05] active:scale-[0.98]"
           >
-            Start today
+            That&apos;s it! Give it a go!
           </a>
         </div>
       </div>
-
-      <style jsx>{`
-        .bg-secondary {
-          background-color: #f4f7fa;
-        }
-        .section-padding {
-          padding-top: 100px;
-          padding-bottom: 100px;
-        }
-        /* Using standard tailwind for the rest to ensure compatibility with Next.js 15 */
-      `}</style>
     </section>
   );
 };
